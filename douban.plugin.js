@@ -1274,7 +1274,7 @@ class PersonBlockKind {
                                                                
                                                                                             
                                                              
-                                                         
+                                                                 
  
 
 /** 典礼某奖项类目下的全部提名/获奖（如「最佳影片」→ 国王的演讲 + 其余候选） */
@@ -1581,15 +1581,14 @@ class DataSlot {
    */
   static          FILTER_SPECS = 'filter.specs';
 
-  // ---- 奖项（AwardDetailPage，双底座统一页） ----
+  // ---- 奖项（AwardDetailPage，插件能力驱动） ----
   /**
-   * 颁奖典礼详情（**上层统一槽位**，豆瓣与 TMDB 两个底座都从这里供数）。
+   * 颁奖典礼详情（统一槽位；任何声明对应能力的底座都可供数）。
    *
    * 参数按命名空间二选一（互斥，绝不猜）：
-   * - `id`（数字典礼 id，豆瓣 /ceremony/{id}，来自 TmdbAward.ceremonyId）；
-   * - `href`（TMDB 网页地址 /award/{id}/ceremony/{n}，来自 TmdbAward.ceremonyHref）。
-   * 页面会按 key 形态带 `src`（id→'douban' / href→'tmdb-api'）锁链；
-   * DataHub.execCap 也按 href/id 显式分流到对应方法，两层防线杜绝串片。
+   * - `id`（数字典礼 id，来自 TmdbAward.ceremonyId）；
+   * - `href`（网页地址，来自 TmdbAward.ceremonyHref）。
+   * `src` 由导航链从插件数据透传，来源锁定防串片；DataHub.execCap 按 href/id 分流 intent。
    */
   static          AWARD_CEREMONY = 'award.ceremony';
 }
@@ -1958,7 +1957,7 @@ class SeasonNumberParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/DoubanExtraParser.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DoubanExtraParser.ts.ref ───────────────
 /**
  * 豆瓣「详情页附加能力」的解析规则（纯函数，零依赖 → 可在 Node 里直接跑真实源码做离线测试）。
  *
@@ -2209,7 +2208,7 @@ class DoubanExtraParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/DoubanJson.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DoubanJson.ts.ref ───────────────
 /**
  * 豆瓣 JSON 安全取值 + 实体映射（2026-10-15 自 DoubanSource.ts 拆出）。
  * 为什么独立成文件：DoubanSource 与 SimklEpisodes（豆瓣底座的分集反查配套）都依赖它
@@ -2792,7 +2791,7 @@ class DoubanJson {
 
 
 
-// ─────────────── entry/src/main/ets/network/PersonInfoParser.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/PersonInfoParser.ts.ref ───────────────
 /**
  * 豆瓣影人基本信息解析（纯函数，零依赖 → Node 可直接 import 真身跑离线测试）。
  *
@@ -2998,7 +2997,7 @@ class PersonInfoParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/DoubanRoleParser.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DoubanRoleParser.ts.ref ───────────────
 /**
  * 豆瓣影人作品「职务串」解析（纯函数，零依赖 → 可在 Node 里直接跑真实源码做离线测试）。
  *
@@ -3115,7 +3114,7 @@ class DoubanRoleParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/SourceTitleMatch.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/SourceTitleMatch.ts.ref ───────────────
 /**
  * 标题匹配打分（纯函数，零依赖 → 可在 Node 里跑真实源码）。
  *
@@ -3246,11 +3245,13 @@ class SourceTitleMatch {
 
 
 
-// ─────────────── entry/src/main/ets/network/SimklEpisodes.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/SimklEpisodes.ts.ref ───────────────
 
 
 
-
+// Simkl 常量（原在宿主 DoubanImdbBridge，插件化后内联到插件侧）
+var SIMKL_BASE         = 'https://api.simkl.com';
+var SIMKL_CLIENT_ID         = 'c721b22482097722a84a20ccc579cf9d232be85b9befe7b7805484d0ddbc6781';
 
 /**
  * Simkl 分集反查（2026-11-15，用户定版：豆瓣剧集分集不再用 360/TVmaze 标题匹配，
@@ -3394,7 +3395,7 @@ class SimklEpisodes {
 
 
 
-// ─────────────── entry/src/main/ets/network/CollectionSearchRank.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/CollectionSearchRank.ts.ref ───────────────
 /**
  * 豆瓣「合集（片单）搜索」的聚合排序规则（纯函数，零依赖 → 可在 Node 里直接跑真实源码做离线测试）。
  *
@@ -3658,7 +3659,7 @@ class CollectionSearchRank {
 
 
 
-// ─────────────── entry/src/main/ets/network/DiscoverSeeds.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DiscoverSeeds.ts.ref ───────────────
 /**
  * 发现页「精选合集 / 奖项」区块的**种子表**（纯数据，零依赖 → 可在 Node 离线台直接跑）。
  *
