@@ -1,5 +1,5 @@
 /* @easymovie-plugin-bundle 1.0.0
-{"id":"com.douban.local","version":"1.0.0","updateUrl":"https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
+{"id":"com.douban.local","version":"1.0.0","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
 @end-manifest */
 // 豆瓣插件 —— 宿主能力垫片 + id/logo 原生能力（quickjs worker 内运行）。
 // 本文件由 tools/build_douban_plugin.mjs 与「DoubanSource 机译体」拼成最终 code。
@@ -12,8 +12,9 @@
 var PluginManifest = {
   id: 'com.douban.local',
   version: '1.0.0',
-  updateUrl: 'https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
+  updateUrl: 'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
   updateUrls: [
+    'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
     'https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
     'https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js'
   ],
@@ -4190,9 +4191,11 @@ class DoubanSource                            {
    * - tv 通道「豆瓣高分」也已死（movie 通道存活）→ 分类词按通道分两份。
    *
    * 换版要点：
-   * - 分类档：movie tab = 豆瓣高分/冷门佳片/经典（首项即默认，恒非空——无 tags 的
-   *   recommend 是"默认推荐小池"）；tv 系 tab 只发 经典/冷门佳片；固化类型 tab
-   *   （动漫/综艺/纪录片）fixedType 已保证 tags 非空 → 分类档默认「全部」；
+   * - ★ 分类档（分类 / 豆瓣高分 / 冷门佳片 / 经典）已按用户定版整体移除：只保留
+   *   类型、形态、地区、年代、排序这些真正区分内容的维度；
+   * - 每个 tab 都显式声明 fixed.mediaType（电影=movie，剧集/动漫/综艺/纪录片=tv），
+   *   FilterPage 会把 fixed 并入筛选 payload；此前剧集 tab 缺该声明，点「剧集」实际
+   *   落到 movie/recommend，是"点击剧集还是电影"的根因；
    * - 年代档升级为豆瓣官方口径：精确年 + 十年档（2010年代…60年代）+ 更早，全部验活；
    * - 排序对齐 csp_Douban：T 综合热度 / R 首播·上映时间 / S 高分优先；
    * - 地区选项仍用 code（CN/US/…），执行时映射豆瓣地区词——首页「国产电影/剧集」
@@ -4202,19 +4205,6 @@ class DoubanSource                            {
     const dim = (key        , title        , options                    )                => {
       return { key: key, title: title, options: options };
     };
-    /* 分类档（movie 通道三词全活；tv 通道「豆瓣高分」已死） */
-    const movieCats                     = [
-      { value: '豆瓣高分', label: '豆瓣高分' }, { value: '冷门佳片', label: '冷门佳片' },
-      { value: '经典', label: '经典' }
-    ];
-    const tvCats                     = [
-      { value: '经典', label: '经典' }, { value: '冷门佳片', label: '冷门佳片' }
-    ];
-    /* 固化类型 tab（动漫/综艺/纪录片）的分类档：默认「全部」，只发与固化词相容的「经典」
-     * （冷门佳片与 综艺/纪录片/动画 组合实测 0 条，宁缺勿发死档） */
-    const fixedCats                     = [
-      { value: '', label: '全部' }, { value: '经典', label: '经典' }
-    ];
     const regions                     = [
       { value: '', label: '全部' }, { value: 'CN', label: '中国大陆' }, { value: 'US', label: '美国' },
       { value: 'JP', label: '日本' }, { value: 'KR', label: '韩国' }, { value: 'GB', label: '英国' },
@@ -4275,29 +4265,28 @@ class DoubanSource                            {
     ];
     return [
       {
-        key: 'movie', title: '电影', dims: [
-          dim('cat', '分类', movieCats), dim('type', '类型', movieTypes), dim('region', '地区', regions),
+        key: 'movie', title: '电影', fixed: { mediaType: 'movie' }, dims: [
+          dim('type', '类型', movieTypes), dim('region', '地区', regions),
           dim('year', '年代', eras), dim('sort', '排序', sorts)]
       },
       {
-        key: 'tv', title: '剧集', dims: [
-          dim('cat', '分类', tvCats), dim('form', '形态', tvForms), dim('type', '类型', tvTypes),
+        key: 'tv', title: '剧集', fixed: { mediaType: 'tv' }, dims: [
+          dim('form', '形态', tvForms), dim('type', '类型', tvTypes),
           dim('region', '地区', regions), dim('year', '年代', eras), dim('sort', '排序', sorts)]
       },
       {
-        key: 'anime', title: '动漫', fixed: { fixedType: '动画' }, dims: [
-          dim('cat', '分类', fixedCats), dim('type', '类型', animeTypes), dim('region', '地区', regions),
+        key: 'anime', title: '动漫', fixed: { mediaType: 'tv', fixedType: '动画' }, dims: [
+          dim('type', '类型', animeTypes), dim('region', '地区', regions),
           dim('year', '年代', eras), dim('sort', '排序', sorts)]
       },
       {
-        key: 'variety', title: '综艺', fixed: { fixedType: '综艺' }, dims: [
-          dim('cat', '分类', fixedCats), dim('form', '形式', varietyForms), dim('region', '地区', regions),
+        key: 'variety', title: '综艺', fixed: { mediaType: 'tv', fixedType: '综艺' }, dims: [
+          dim('form', '形式', varietyForms), dim('region', '地区', regions),
           dim('year', '年代', eras), dim('sort', '排序', sorts)]
       },
       {
-        key: 'doc', title: '纪录片', fixed: { fixedType: '纪录片' }, dims: [
-          dim('cat', '分类', fixedCats), dim('region', '地区', regions),
-          dim('year', '年代', eras), dim('sort', '排序', sorts)]
+        key: 'doc', title: '纪录片', fixed: { mediaType: 'tv', fixedType: '纪录片' }, dims: [
+          dim('region', '地区', regions), dim('year', '年代', eras), dim('sort', '排序', sorts)]
       }
     ];
   }
@@ -4309,11 +4298,8 @@ class DoubanSource                            {
    * 的选项（逐词探针验证），天然不会越界，仅地区 code 查不到词时防御性报错。
    */
           async fetchFilterPage(payload                        )                       {
-    // 通道判定：payload 显式带 mediaType（电影/剧集 tab）按它走；固化类型 tab
-    // （动漫/综艺/纪录片，fixed 里只有 fixedType）**没有 mediaType** —— 2026-11-02 修复
-    // 「综艺筛选不可用」：默认落到 movie 通道后 tags=综艺 在 /movie/recommend 是 0 条
-    // （total=0 实锤），动漫/纪录片的类型词表本就是剧集语义 → 无 mediaType 一律走 tv 通道
-    // （tv+动画/tv+纪录片/tv+综艺 全组合 200 且有数据，2026-11-02 探针复测）。
+    // 通道判定：每个 tab 都显式声明 fixed.mediaType（动漫/综艺/纪录片同为 tv），
+    // FilterPage 原样并入 payload；缺省时按 fixedType 落 tv，避免旧调用落回 movie 通道。
     const fixedType         = (payload['fixedType'] ?? '').trim();
     const hasMediaType          = payload['mediaType'] !== undefined;
     const mediaType                 = hasMediaType
@@ -4348,13 +4334,7 @@ class DoubanSource                            {
     if (year.length > 0) {
       tags.push(year);
     }
-    // 分类档（2026-11-01 换版）：电影/剧集 tab 首项非空（页面 freshPicks 保证回传），
-    // 兜底小池；固化类型 tab 默认「全部」= 不加分类词（fixedType 已保证 tags 非空）。
-    // ★ 旧默认「热门」已被豆瓣下架（单独用也 0 条），绝不回填。
-    const cat         = (payload['cat'] ?? '').trim();
-    if (cat.length > 0) {
-      tags.push(cat);
-    }
+    // 分类档（豆瓣高分/冷门佳片/经典）已整体移除，不接收 payload['cat']。
     const sort         = payload['sort'] ?? 'T';
     return this.recommendByWords(mediaType, cats, tags, sort, page);
   }
