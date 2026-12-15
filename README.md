@@ -19,17 +19,17 @@ EasyMovie 的数据底座（TMDB / Bangumi / 豆瓣 / 短剧百科）以**插件
 
 插件管理页每张卡片的「更新」按钮读取插件 manifest 的 `updateUrl`，从下列地址拉取并暂存到 `.next`，校验通过后热更新。
 
+四个底座的插件包均在本仓库 `main` 分支根目录，文件名一律以 `.plugin.js` 结尾；manifest 的 `updateUrl` 即下面的原始直连地址，备用 CDN 为 `https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/<文件名>`。
+
 ### TMDB
 
-- **镜像加速**：`https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.tmdb.local`
-- 原始直连：`https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.tmdb.local`
-- 包文件（本仓库）：`https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js`
+- **镜像加速**：`https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js`
+- 原始直连：`https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js`
 
 ### Bangumi
 
-- **镜像加速**：`https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.bangumi.local`
-- 原始直连：`https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.bangumi.local`
-- 包文件（本仓库）：`https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js`
+- **镜像加速**：`https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js`
+- 原始直连：`https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js`
 
 ### 豆瓣
 
