@@ -787,7 +787,7 @@ class PersonBlockKind {
                                                                
                                                                                             
                                                              
-                                                         
+                                                                 
  
 
 /** 典礼某奖项类目下的全部提名/获奖（如「最佳影片」→ 国王的演讲 + 其余候选） */
@@ -2851,8 +2851,7 @@ async function invoke(request) {
   var intent = request && request.intent ? request.intent : '';
   var p = (request && request.params) || {};
   var ctx = (request && request.context) || {};
-  if (ctx.source && ctx.source !== SOURCE && ctx.source !== APP_SOURCE
-    && ctx.source.indexOf('duanju') < 0) {
+  if (ctx.source && ctx.source !== SOURCE && ctx.source !== APP_SOURCE) {
     return failure('UNSUPPORTED', '短剧插件拒绝来源 ' + ctx.source);
   }
 
