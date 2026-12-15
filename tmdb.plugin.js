@@ -1,5 +1,5 @@
 /* @easymovie-plugin-bundle 1.0.0
-{"id":"com.tmdb.local","version":"1.0.0","updateUrl":"https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.tmdb.local","updateUrls":["https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.tmdb.local","https://cdn.jsdelivr.net/gh/ssp-lgh/EasyMovie@main/entry/src/main/resources/rawfile/plugins/com.tmdb.local"],"abi":1,"contentKind":"regular","display":{"name":"TMDB","description":"TMDB 官方元数据：影视 / 影人 / 奖项 / 分季","author":"EasyMovie"},"sourceCard":{"sourceId":"tmdb-api","label":"TMDB","short":"数据最全","brand":"#01B4E4","englishLabel":"The Movie Database","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzEyM0M1MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAzMjIzOSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxLDUwLjMzNDMpIHNjYWxlKDAuMzAwOCwwLjMwMzQpIj48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB4Mj0iNTEyIiB5MT0iMjU4LjYiIHkyPSIyNTguNiIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDUxNC42KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzkwY2VhMSIvPjxzdG9wIG9mZnNldD0iLjU2IiBzdG9wLWNvbG9yPSIjM2NiZWM5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBiM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48cGF0aCBkPSJNMTQxLjIgMjU2YzAtMjcgMjEuOC00OC45IDQ4LjgtNDloLjEtLjNjMjcgMCA0OC45IDIxLjkgNDguOSA0OC45di4xYzAgMjctMjEuOSA0OC45LTQ4LjkgNDguOWguM2MtMjcgMC00OC45LTIxLjktNDguOS00OC45bTIyOC43LTg2LjdoOTFjMjcgMCA0OC45LTIxLjkgNDguOS00OC45UzQ4OCA3MS41IDQ2MSA3MS40aC05MS4xYy0yNyAwLTQ4LjkgMjEuOS00OC45IDQ4Ljl2LjFjMCAyNy4xIDIxLjkgNDguOSA0OC45IDQ4LjlNNTcuMyA0NDAuNGgxNzYuOGMyNyAwIDQ4LjktMjEuOSA0OC45LTQ4LjlzLTIxLjgtNDguOS00OC44LTQ5SDU3LjNjLTI3IDAtNDguOSAyMS45LTQ4LjkgNDguOXYuMWMuMSAyNyAyMS45IDQ4LjkgNDguOSA0OC45bTIzMi4yLTEzNS41aDE3LjNsNDAuNC05Ny44aC0yMy4xbC0yNC42IDY0LjJoLS4zTDI3NSAyMDdoLTI0LjZ6bTg5LjcgMGgyMS42VjIwN2gtMjEuNnptNjEuNCAwaDY5VjI4NWgtNDcuNHYtMTkuOWg0Mi41di0xOS45aC00Mi41VjIyN2g0NC45di0yMGgtNjYuNHpNMjcuOSAxNjkuNGgyMS42VjkwLjZoMjcuOVY3MS41SDB2MTkuMWgyNy45em04MCAwaDIxLjZ2LTQyLjNoNDEuOHY0Mi4zaDIxLjZWNzEuNWgtMjEuNlYxMDhoLTQxLjlWNzEuNUgxMDh2OTcuOXptMTE0LjEgMGg2OS4ydi0xOS45aC00Ny43di0xOS45SDI4NnYtMTkuOWgtNDIuNVY5MS40aDQ0LjlWNzEuNUgyMjJ6TTMuNSAzMDVoMjEuNHYtNzUuMWguM0w1MC4xIDMwNWgxNi4zbDI1LjctNzUuMWguM1YzMDVIMTE0di05OEg4MS41bC0yMi43IDYzLjloLS4zTDM2IDIwN0gzLjN6bTMxMCAxMzUuNWgzNWM3LjEgMCAxNC4xLTEgMjAuOS0zLjIgNi40LTIgMTIuMy01LjIgMTcuNi05LjMgNS4xLTQuMSA5LjItOS4zIDEyLjEtMTUuMiAzLjItNi41IDQuOC0xMy43IDQuOC0yMSAuMi03LjktMS40LTE1LjctNC42LTIyLjgtMi45LTYtNy4yLTExLjMtMTIuNS0xNS4zLTUuNi00LTExLjktNi44LTE4LjYtOC40LTcuMy0xLjgtMTQuOC0yLjgtMjIuMy0yLjhoLTMyLjR6bTIxLjYtNzhoMTIuN2M0LjQgMCA4LjcuNiAxMi45IDEuNyAzLjkgMS4xIDcuNSAyLjggMTAuNyA1LjIgMy4xIDIuMyA1LjUgNS4zIDcuMiA4LjggMS45IDMuOSAyLjggOC4yIDIuOCAxMi41LjEgNC44LS44IDkuNi0yLjggMTQuMS0xLjcgMy42LTQuMiA2LjgtNy40IDkuMi0zLjMgMi40LTcuMSA0LjEtMTEuMSA1LjEtNC41IDEtOS4yIDEuNi0xMy44IDEuNUgzMzV6bTEwMCA3OGg0MC4xYzQuNCAwIDguOC0uNSAxMy4xLTEuNCA0LjItLjggOC4yLTIuNCAxMS44LTQuNiAzLjUtMi4xIDYuNC00LjkgOC42LTguMyAyLjMtMy45IDMuNS04LjQgMy4zLTEyLjkgMC0zLS41LTYtMS41LTguOS0xLTIuNy0yLjQtNS4xLTQuMy03LjJzLTQuMi0zLjgtNi44LTUuMWMtMi44LTEuNC01LjctMi4zLTguOC0yLjh2LS4zYzQuOC0xLjQgOS00LjEgMTIuMy03LjggMy4yLTMuOSA0LjgtOC44IDQuNi0xMy44LjItNC41LS45LTktMy4yLTEyLjktMi4xLTMuMi00LjktNS44LTguMy03LjYtMy42LTEuOC03LjUtMy4xLTExLjUtMy42LTQuMi0uNi04LjUtLjktMTIuOC0uOWgtMzYuNXY5OC4xem0yMS42LTc5LjdoMTQuN2MxLjcgMCAzLjQuMiA1LjEuNSAxLjYuMyAzLjIuOCA0LjcgMS42IDEuNC43IDIuNiAxLjggMy40IDMuMS45IDEuNSAxLjQgMy4zIDEuMyA1IDAgMS43LS40IDMuNC0xLjIgNS0uNyAxLjQtMS44IDIuNS0zLjEgMy4zLTEuMy45LTIuOCAxLjUtNC4zIDEuOC0xLjYuNC0zLjMuNi00LjkuNmgtMTUuOXptMCAzOS4ySDQ3M2MxLjkgMCAzLjguMSA1LjcuNHMzLjguOCA1LjUgMS41IDMuMiAxLjggNC40IDMuMmMxLjIgMS42IDEuOCAzLjUgMS43IDUuNS4xIDEuOS0uNCAzLjctMS4zIDUuNC0uOCAxLjQtMiAyLjctMy40IDMuNnMtMyAxLjYtNC42IDEuOWMtMS43LjQtMy40LjUtNS4xLjZoLTE5LjR6IiBmaWxsPSJ1cmwoI2EpIi8+PC9nPjwvc3ZnPg0K","configHint":"令牌 / 语言 / 纯净模式","isDefault":true,"routePriority":10,"configBindings":{"token":"tmdbToken|tmdb-api|token","apiBase":"tmdbApiBase|tmdb-api|apiBase","lang":"tmdbLang|tmdb-api|lang","imageBase":"imageBase|tmdb-api|imageBase","pureMode":"tmdbPureMode|tmdb-api|pureMode","scrape":"tmdbScrape||"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.imdbId","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.searchScrape","media.scrapeSeasons"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["themoviedb.org","api.themoviedb.org","api.tmdb.org","www.themoviedb.org","images.tmdb.org","image.tmdb.org","douban.com","doubanio.com","qlever.dev","simkl.com"],"configSchema":[{"key":"token","type":"secret","label":"TMDB 访问令牌","description":"v4 Bearer / v3 Key","default":""},{"key":"apiBase","type":"text","label":"接口基址","description":"留空用官方接口","default":""},{"key":"lang","type":"enum","label":"默认语言","default":"zh-CN","options":[{"value":"zh-CN","label":"中文（简体）"},{"value":"zh-TW","label":"中文（繁體）"},{"value":"en-US","label":"English"},{"value":"ja-JP","label":"日本語"},{"value":"ko-KR","label":"한국어"}]},{"key":"imageBase","type":"text","label":"图片 CDN 基址","description":"留空用官方 CDN","default":""},{"key":"pureMode","type":"bool","label":"纯净模式","description":"过滤成人内容","default":true},{"key":"scrape","type":"bool","label":"启用资源刮削","description":"用本底座做刮削源","default":true}],"paramsSchema":{"media.logo":[{"key":"id","type":"text","label":"TMDB id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"httpPolicy":{"proxyHosts":[{"host":"api.themoviedb.org","match":"suffix"},{"host":"api.tmdb.org","match":"suffix"}]},"imagePolicy":{"domains":[{"domains":[{"host":"tmdb.org","match":"suffix"},{"host":"themoviedb.org","match":"suffix"},{"host":"tmdb.nycu.moe","match":"exact"}],"candidateFamily":true,"wash":{"pattern":"(\\/t\\/p\\/)(?:w92|w154|w185|w300|w342|w500|w780|w1280|w1920|original)(\\/)","replacement":"$1w300$2"}}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.logo":3600000}},"openUrlPolicy":"allow"}
+{"id":"com.tmdb.local","version":"1.0.0","updateUrl":"https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","updateUrls":["https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/tmdb.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"TMDB","description":"TMDB 官方元数据：影视 / 影人 / 奖项 / 分季","author":"EasyMovie"},"sourceCard":{"sourceId":"tmdb-api","label":"TMDB","short":"数据最全","brand":"#01B4E4","englishLabel":"The Movie Database","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzEyM0M1MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAzMjIzOSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxLDUwLjMzNDMpIHNjYWxlKDAuMzAwOCwwLjMwMzQpIj48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB4Mj0iNTEyIiB5MT0iMjU4LjYiIHkyPSIyNTguNiIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDUxNC42KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzkwY2VhMSIvPjxzdG9wIG9mZnNldD0iLjU2IiBzdG9wLWNvbG9yPSIjM2NiZWM5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBiM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48cGF0aCBkPSJNMTQxLjIgMjU2YzAtMjcgMjEuOC00OC45IDQ4LjgtNDloLjEtLjNjMjcgMCA0OC45IDIxLjkgNDguOSA0OC45di4xYzAgMjctMjEuOSA0OC45LTQ4LjkgNDguOWguM2MtMjcgMC00OC45LTIxLjktNDguOS00OC45bTIyOC43LTg2LjdoOTFjMjcgMCA0OC45LTIxLjkgNDguOS00OC45UzQ4OCA3MS41IDQ2MSA3MS40aC05MS4xYy0yNyAwLTQ4LjkgMjEuOS00OC45IDQ4Ljl2LjFjMCAyNy4xIDIxLjkgNDguOSA0OC45IDQ4LjlNNTcuMyA0NDAuNGgxNzYuOGMyNyAwIDQ4LjktMjEuOSA0OC45LTQ4LjlzLTIxLjgtNDguOS00OC44LTQ5SDU3LjNjLTI3IDAtNDguOSAyMS45LTQ4LjkgNDguOXYuMWMuMSAyNyAyMS45IDQ4LjkgNDguOSA0OC45bTIzMi4yLTEzNS41aDE3LjNsNDAuNC05Ny44aC0yMy4xbC0yNC42IDY0LjJoLS4zTDI3NSAyMDdoLTI0LjZ6bTg5LjcgMGgyMS42VjIwN2gtMjEuNnptNjEuNCAwaDY5VjI4NWgtNDcuNHYtMTkuOWg0Mi41di0xOS45aC00Mi41VjIyN2g0NC45di0yMGgtNjYuNHpNMjcuOSAxNjkuNGgyMS42VjkwLjZoMjcuOVY3MS41SDB2MTkuMWgyNy45em04MCAwaDIxLjZ2LTQyLjNoNDEuOHY0Mi4zaDIxLjZWNzEuNWgtMjEuNlYxMDhoLTQxLjlWNzEuNUgxMDh2OTcuOXptMTE0LjEgMGg2OS4ydi0xOS45aC00Ny43di0xOS45SDI4NnYtMTkuOWgtNDIuNVY5MS40aDQ0LjlWNzEuNUgyMjJ6TTMuNSAzMDVoMjEuNHYtNzUuMWguM0w1MC4xIDMwNWgxNi4zbDI1LjctNzUuMWguM1YzMDVIMTE0di05OEg4MS41bC0yMi43IDYzLjloLS4zTDM2IDIwN0gzLjN6bTMxMCAxMzUuNWgzNWM3LjEgMCAxNC4xLTEgMjAuOS0zLjIgNi40LTIgMTIuMy01LjIgMTcuNi05LjMgNS4xLTQuMSA5LjItOS4zIDEyLjEtMTUuMiAzLjItNi41IDQuOC0xMy43IDQuOC0yMSAuMi03LjktMS40LTE1LjctNC42LTIyLjgtMi45LTYtNy4yLTExLjMtMTIuNS0xNS4zLTUuNi00LTExLjktNi44LTE4LjYtOC40LTcuMy0xLjgtMTQuOC0yLjgtMjIuMy0yLjhoLTMyLjR6bTIxLjYtNzhoMTIuN2M0LjQgMCA4LjcuNiAxMi45IDEuNyAzLjkgMS4xIDcuNSAyLjggMTAuNyA1LjIgMy4xIDIuMyA1LjUgNS4zIDcuMiA4LjggMS45IDMuOSAyLjggOC4yIDIuOCAxMi41LjEgNC44LS44IDkuNi0yLjggMTQuMS0xLjcgMy42LTQuMiA2LjgtNy40IDkuMi0zLjMgMi40LTcuMSA0LjEtMTEuMSA1LjEtNC41IDEtOS4yIDEuNi0xMy44IDEuNUgzMzV6bTEwMCA3OGg0MC4xYzQuNCAwIDguOC0uNSAxMy4xLTEuNCA0LjItLjggOC4yLTIuNCAxMS44LTQuNiAzLjUtMi4xIDYuNC00LjkgOC42LTguMyAyLjMtMy45IDMuNS04LjQgMy4zLTEyLjkgMC0zLS41LTYtMS41LTguOS0xLTIuNy0yLjQtNS4xLTQuMy03LjJzLTQuMi0zLjgtNi44LTUuMWMtMi44LTEuNC01LjctMi4zLTguOC0yLjh2LS4zYzQuOC0xLjQgOS00LjEgMTIuMy03LjggMy4yLTMuOSA0LjgtOC44IDQuNi0xMy44LjItNC41LS45LTktMy4yLTEyLjktMi4xLTMuMi00LjktNS44LTguMy03LjYtMy42LTEuOC03LjUtMy4xLTExLjUtMy42LTQuMi0uNi04LjUtLjktMTIuOC0uOWgtMzYuNXY5OC4xem0yMS42LTc5LjdoMTQuN2MxLjcgMCAzLjQuMiA1LjEuNSAxLjYuMyAzLjIuOCA0LjcgMS42IDEuNC43IDIuNiAxLjggMy40IDMuMS45IDEuNSAxLjQgMy4zIDEuMyA1IDAgMS43LS40IDMuNC0xLjIgNS0uNyAxLjQtMS44IDIuNS0zLjEgMy4zLTEuMy45LTIuOCAxLjUtNC4zIDEuOC0xLjYuNC0zLjMuNi00LjkuNmgtMTUuOXptMCAzOS4ySDQ3M2MxLjkgMCAzLjguMSA1LjcuNHMzLjguOCA1LjUgMS41IDMuMiAxLjggNC40IDMuMmMxLjIgMS42IDEuOCAzLjUgMS43IDUuNS4xIDEuOS0uNCAzLjctMS4zIDUuNC0uOCAxLjQtMiAyLjctMy40IDMuNnMtMyAxLjYtNC42IDEuOWMtMS43LjQtMy40LjUtNS4xLjZoLTE5LjR6IiBmaWxsPSJ1cmwoI2EpIi8+PC9nPjwvc3ZnPg0K","configHint":"令牌 / 语言 / 纯净模式","isDefault":true,"routePriority":10,"configBindings":{"token":"tmdbToken|tmdb-api|token","apiBase":"tmdbApiBase|tmdb-api|apiBase","lang":"tmdbLang|tmdb-api|lang","imageBase":"imageBase|tmdb-api|imageBase","pureMode":"tmdbPureMode|tmdb-api|pureMode","scrape":"tmdbScrape||"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.imdbId","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.scrapeResolve","media.scrapeSeasons"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["themoviedb.org","api.themoviedb.org","api.tmdb.org","www.themoviedb.org","images.tmdb.org","image.tmdb.org","douban.com","doubanio.com","qlever.dev","simkl.com"],"configSchema":[{"key":"token","type":"secret","label":"TMDB 访问令牌","description":"v4 Bearer / v3 Key","default":""},{"key":"apiBase","type":"text","label":"接口基址","description":"留空用官方接口","default":""},{"key":"imageBase","type":"text","label":"图片 CDN 基址","description":"留空用官方 CDN","default":""},{"key":"lang","type":"enum","label":"默认语言","default":"zh-CN","options":[{"value":"zh-CN","label":"中文（简体）"},{"value":"zh-TW","label":"中文（繁體）"},{"value":"en-US","label":"English"},{"value":"ja-JP","label":"日本語"},{"value":"ko-KR","label":"한국어"}]},{"key":"pureMode","type":"bool","label":"纯净模式","description":"过滤成人内容","default":true},{"key":"scrape","type":"bool","label":"启用资源刮削","description":"用本底座做刮削源","default":true}],"paramsSchema":{"media.logo":[{"key":"id","type":"text","label":"TMDB id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"httpPolicy":{"proxyHosts":[{"host":"api.themoviedb.org","match":"suffix"},{"host":"api.tmdb.org","match":"suffix"}]},"imagePolicy":{"domains":[{"domains":[{"host":"tmdb.org","match":"suffix"},{"host":"themoviedb.org","match":"suffix"},{"host":"tmdb.nycu.moe","match":"exact"}],"candidateFamily":true,"wash":{"pattern":"(\\/t\\/p\\/)(?:w92|w154|w185|w300|w342|w500|w780|w1280|w1920|original)(\\/)","replacement":"$1w300$2"}}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.logo":3600000}},"openUrlPolicy":"allow"}
 @end-manifest */
 // TMDB 插件 —— 宿主能力垫片 + 配置/反爬载体（quickjs worker 内运行）。
 // 本文件由 tools/build_tmdb_plugin.mjs 与 TmdbApi/TmdbApiSource 机译体拼成最终脚本。
@@ -14,10 +14,10 @@
 var PluginManifest = {
   id: 'com.tmdb.local',
   version: '1.0.0',
-  updateUrl: 'https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.tmdb.local',
+  updateUrl: 'https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js',
   updateUrls: [
-    'https://raw.githubusercontent.com/ssp-lgh/EasyMovie/main/entry/src/main/resources/rawfile/plugins/com.tmdb.local',
-    'https://cdn.jsdelivr.net/gh/ssp-lgh/EasyMovie@main/entry/src/main/resources/rawfile/plugins/com.tmdb.local'
+    'https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js',
+    'https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/tmdb.plugin.js'
   ],
   abi: 1,
   contentKind: 'regular',
@@ -57,8 +57,8 @@ var PluginManifest = {
     'media.logo', 'media.watchProviders', 'media.imdbId',
     'media.sections', 'media.section', 'media.filters', 'media.detailBlocks', 'media.detailBlock',
     'media.personBlocks', 'media.personBlock', 'media.searchTabs', 'media.capabilities',
-    // 刮削：每个底座都能作为刮削源（当前底座提供候选 + 季列表）
-    'media.searchScrape', 'media.scrapeSeasons'
+    // 刮削：插件侧自判匹配只回 id，宿主按 id 补全
+    'media.scrapeResolve', 'media.scrapeSeasons'
   ],
   blockKinds: ['mediaRow', 'chart', 'schedule', 'collectionRow', 'awards', 'credits', 'text', 'filterPanel'],
   hostAllowlist: [
@@ -69,13 +69,13 @@ var PluginManifest = {
   configSchema: [
     { key: 'token', type: 'secret', label: 'TMDB 访问令牌', description: 'v4 Bearer / v3 Key', default: '' },
     { key: 'apiBase', type: 'text', label: '接口基址', description: '留空用官方接口', default: '' },
+    { key: 'imageBase', type: 'text', label: '图片 CDN 基址', description: '留空用官方 CDN', default: '' },
     { key: 'lang', type: 'enum', label: '默认语言', default: 'zh-CN',
       options: [
         { value: 'zh-CN', label: '中文（简体）' }, { value: 'zh-TW', label: '中文（繁體）' },
         { value: 'en-US', label: 'English' }, { value: 'ja-JP', label: '日本語' },
         { value: 'ko-KR', label: '한국어' }
       ] },
-    { key: 'imageBase', type: 'text', label: '图片 CDN 基址', description: '留空用官方 CDN', default: '' },
     { key: 'pureMode', type: 'bool', label: '纯净模式', description: '过滤成人内容', default: true },
     { key: 'scrape', type: 'bool', label: '启用资源刮削', description: '用本底座做刮削源', default: true }
   ],
@@ -1063,7 +1063,7 @@ class PersonBlockKind {
                                                                
                                                                                             
                                                              
-                                                         
+                                                                 
  
 
 /** 典礼某奖项类目下的全部提名/获奖（如「最佳影片」→ 国王的演讲 + 其余候选） */
@@ -1370,15 +1370,14 @@ class DataSlot {
    */
   static          FILTER_SPECS = 'filter.specs';
 
-  // ---- 奖项（AwardDetailPage，双底座统一页） ----
+  // ---- 奖项（AwardDetailPage，插件能力驱动） ----
   /**
-   * 颁奖典礼详情（**上层统一槽位**，豆瓣与 TMDB 两个底座都从这里供数）。
+   * 颁奖典礼详情（统一槽位；任何声明对应能力的底座都可供数）。
    *
    * 参数按命名空间二选一（互斥，绝不猜）：
-   * - `id`（数字典礼 id，豆瓣 /ceremony/{id}，来自 TmdbAward.ceremonyId）；
-   * - `href`（TMDB 网页地址 /award/{id}/ceremony/{n}，来自 TmdbAward.ceremonyHref）。
-   * 页面会按 key 形态带 `src`（id→'douban' / href→'tmdb-api'）锁链；
-   * DataHub.execCap 也按 href/id 显式分流到对应方法，两层防线杜绝串片。
+   * - `id`（数字典礼 id，来自 TmdbAward.ceremonyId）；
+   * - `href`（网页地址，来自 TmdbAward.ceremonyHref）。
+   * `src` 由导航链从插件数据透传，来源锁定防串片；DataHub.execCap 按 href/id 分流 intent。
    */
   static          AWARD_CEREMONY = 'award.ceremony';
 }
@@ -1591,7 +1590,7 @@ class ConcurrentPool {
 
 
 
-// ─────────────── entry/src/main/ets/network/DiscoverSeeds.ts ───────────────
+// ─────────────── tools/fixtures/tmdb-native/DiscoverSeeds.ts.ref ───────────────
 /**
  * 发现页「精选合集 / 奖项」区块的**种子表**（纯数据，零依赖 → 可在 Node 离线台直接跑）。
  *
@@ -3651,6 +3650,81 @@ function pageNo(p) {
 }
 function mediaTypeOf(p) { return strOf(p) === 'tv' ? 'tv' : 'movie'; }
 
+/* ===== 刮削裁决（方案 A）：匹配算法在插件内，宿主只按返回的 id 补全数据 ===== */
+function scrapeNorm(s) {
+  var t = strOf(s).toLowerCase();
+  try { t = t.replace(/[\u4e00-\u9fa5a-z0-9]+/g, function (w) { return w; }); } catch (e) {}
+  t = t.replace(/[\s\p{P}\p{S}]+/gu, '');
+  return t;
+}
+function scrapeDice(a, b) {
+  if (!a || !b) return 0;
+  if (a === b) return 1;
+  if (a.length === 1 || b.length === 1) return a.indexOf(b) >= 0 || b.indexOf(a) >= 0 ? 1 : 0;
+  var m = {};
+  for (var i = 0; i < a.length - 1; i++) { var g = a.substr(i, 2); m[g] = (m[g] || 0) + 1; }
+  var inter = 0;
+  for (var j = 0; j < b.length - 1; j++) { var h = b.substr(j, 2); if (m[h] > 0) { inter++; m[h]--; } }
+  return (2 * inter) / ((a.length - 1) + (b.length - 1));
+}
+function scrapeYear(s) {
+  var m = strOf(s).match(/(?:19|20)\d{2}/);
+  return m ? Number(m[0]) : 0;
+}
+function scrapeSim(q, cand) {
+  var base = scrapeDice(q, cand);
+  var contain = (q.length >= 2 && cand.indexOf(q) >= 0) || (cand.length >= 2 && q.indexOf(cand) >= 0);
+  return contain ? Math.max(base, 0.9) : base;
+}
+/** 单条候选打分：中文名/原名取最大 + 年份闸门 + 类型闸门，与宿主旧 ScrapeEngine 同口径。 */
+function scrapeScore(title, year, hintMt, c) {
+  var q = scrapeNorm(title);
+  if (!q) return 0;
+  var ct = scrapeNorm(c.title);
+  var co = scrapeNorm(c.original_title || c.originalTitle || '');
+  var sim = Math.max(scrapeSim(q, ct), co ? scrapeSim(q, co) : 0);
+  if (sim <= 0) return 0;
+  var qy = Number(year) > 0 ? Number(year) : scrapeYear(title);
+  var cy = scrapeYear(c.release_date || c.releaseDate || c.air_date || c.airDate || '');
+  if (qy > 0 && cy > 0) {
+    var diff = Math.abs(qy - cy);
+    if (diff > 1) sim = sim * 0.6 - Math.min(0.2, (diff - 1) * 0.04);
+  }
+  var mt = c.media_type || c.mediaType || 'movie';
+  if (hintMt && hintMt !== 'all' && mt !== hintMt) sim = sim * 0.75;
+  return Math.max(0, Math.min(1, sim));
+}
+/**
+ * media.scrapeResolve 实现：按电影/剧集两路搜索 → 插件内打分 → 返回 {id, mediaType, score, accepted}。
+ * ★ 阈值（ACCEPT=0.80 / COVER=0.58）在插件内，宿主不再持有裁决常量（老包降级路径除外）。
+ */
+async function scrapeResolveHits(title, year, kind, hintMt) {
+  var q = strOf(title).trim();
+  if (!q) return [];
+  var mts = hintMt === 'tv' || hintMt === 'movie' ? [hintMt] : ['movie', 'tv'];
+  var hits = [];
+  for (var i = 0; i < mts.length; i++) {
+    try {
+      var page = await __source.searchByType(q, mts[i], 1);
+      var arr = page && page.results ? page.results : [];
+      for (var j = 0; j < arr.length && j < 8; j++) {
+        var c = arr[j];
+        var sc = scrapeScore(q, year, mts[i], c);
+        if (sc <= 0) continue;
+        hits.push({ id: numOf(c.id), mediaType: mts[i], score: sc, accepted: sc >= 0.80 });
+      }
+    } catch (e) { /* 单路失败不影响另一路 */ }
+  }
+  hits.sort(function (a, b) { return b.score - a.score; });
+  var seen = {};
+  var out = [];
+  for (var k = 0; k < hits.length; k++) {
+    var key = hits[k].mediaType + ':' + hits[k].id;
+    if (!seen[key]) { seen[key] = 1; out.push(hits[k]); }
+  }
+  return out.slice(0, 16);
+}
+
 /** 应用每次请求携带的配置（applyConfig 是同步接口，故配置随信封下发，立即生效）。 */
 function applyParams(p) {
   // 配置键映射与 header.applyCfg 一致；token 直接灌进真身 TmdbApi 静态字段。
@@ -3708,8 +3782,7 @@ async function invoke(request) {
   var intent = request && request.intent ? request.intent : '';
   var p = (request && request.params) || {};
   var ctx = (request && request.context) || {};
-  if (ctx.source && ctx.source !== SOURCE && ctx.source !== APP_SOURCE
-    && ctx.source.indexOf('tmdb') < 0) {
+  if (ctx.source && ctx.source !== SOURCE && ctx.source !== APP_SOURCE) {
     return failure('UNSUPPORTED', 'TMDB 插件拒绝来源 ' + ctx.source);
   }
   applyParams(p);
@@ -3734,11 +3807,10 @@ async function invoke(request) {
   }
   if (intent === 'capabilities.refresh') return ok(PluginManifest.capabilities.slice());
 
-  // 刮削：其它底座也能复用 TMDB 作刮削源（显式 source 锁定时放行 tmdb 族来源）
-  // ★ 这两个 intent 在视图区，id/mt 变量尚未声明（在下方 switch 前），必须就地算。
-  if (intent === 'media.searchScrape') {
+  // 刮削裁决（scrapeResolve / scrapeSeasons）在视图区就地处理，id/mt 尚未声明。
+  if (intent === 'media.scrapeResolve') {
     return await call(async function () {
-      return ok(await __source.searchByType(strOf(p.q), mediaTypeOf(p), pageNo(p.page)));
+      return ok(await scrapeResolveHits(strOf(p.title), strOf(p.year), strOf(p.kind), strOf(p.hintMt)));
     });
   }
   if (intent === 'media.scrapeSeasons') {
