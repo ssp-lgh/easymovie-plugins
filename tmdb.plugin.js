@@ -3058,16 +3058,17 @@ class TmdbApiSource                            {
       { value: 'HK', label: '中国香港' }, { value: 'TW', label: '中国台湾' },
       { value: 'TH', label: '泰国' }, { value: 'ES', label: '西班牙' }
     ];
-    // 年份档：2000—2026 逐年可选，再以年代覆盖更早作品（年代与精确年不重叠）。
+    // 年份档对齐豆瓣粒度：2019—2026 逐年，2010/2000 收进「年代」，更早以十年档覆盖。
+    // （旧版 2000—2026 逐年 + 4 位年代 value 与解析正则 \d{3}s 不匹配，导致年代档失效。）
     const years                     = [{ value: '', label: '全部' }];
-    for (let y         = 2026; y >= 2000; y--) {
+    for (let y         = 2026; y >= 2019; y--) {
       years.push({ value: `${y}`, label: `${y}` });
     }
     years.push(
+      { value: '2010s', label: '2010年代' }, { value: '2000s', label: '2000年代' },
       { value: '1990s', label: '90年代' }, { value: '1980s', label: '80年代' },
       { value: '1970s', label: '70年代' }, { value: '1960s', label: '60年代' },
-      { value: '1950s', label: '50年代' }, { value: '1940s', label: '40年代' },
-      { value: 'older', label: '1939及更早' }
+      { value: 'older', label: '更早' }
     );
     const sorts                     = [
       { value: 'popularity', label: '热门优先' }, { value: 'rating', label: '评分最高' },
@@ -3177,13 +3178,15 @@ class TmdbApiSource                            {
     }
     const year         = payload['year'] ?? '';
     if (year === 'older') {
-      p.releaseDateLte = '1939-12-31';
+      p.releaseDateLte = '1959-12-31';
     } else if (/^\d{4}$/.test(year)) {
       p.releaseDateGte = `${year}-01-01`;
       p.releaseDateLte = `${year}-12-31`;
-    } else if (/^\d{3}s$/.test(year)) {
-      // 年代档（1990s…1940s）→ 十年区间；discover 按 mediaType 映射到对应日期字段
-      const start         = Number.parseInt(year.slice(0, 3), 10) * 10;
+    } else if (/^\d{4}s$/.test(year)) {
+      // 年代档（2010s…1960s）→ 十年区间；discover 按 mediaType 映射到对应日期字段。
+      // ★ 正则须为 \d{4}s（value 是 '1990s' 四位），旧 \d{3}s 永不匹配 → 年代档失效，
+      //   请求不带任何日期条件，返回默认热门，看起来「不是这个时间段」。
+      const start         = Number.parseInt(year.slice(0, 4), 10);
       p.releaseDateGte = `${start}-01-01`;
       p.releaseDateLte = `${start + 9}-12-31`;
     }

@@ -4236,10 +4236,7 @@ class DoubanSource                            {
       { value: '武侠', label: '武侠' }, { value: '灾难', label: '灾难' }, { value: '西部', label: '西部' },
       { value: '动画', label: '动画' }, { value: '纪录片', label: '纪录片' }, { value: '短片', label: '短片' }
     ];
-    /* 剧集：形态（csp_Douban 的「类型」维：电视剧/综艺）+ 形式词（电视剧形式+综艺形式并集） */
-    const tvForms                     = [
-      { value: '', label: '全部' }, { value: '电视剧', label: '电视剧' }, { value: '综艺', label: '综艺' }
-    ];
+    /* 剧集类型词（形态已由 fixedForm='电视剧' 固化，不再下发形态维度） */
     const tvTypes                     = [
       { value: '', label: '全部' }, { value: '喜剧', label: '喜剧' }, { value: '爱情', label: '爱情' },
       { value: '悬疑', label: '悬疑' }, { value: '动画', label: '动画' }, { value: '武侠', label: '武侠' },
@@ -4270,8 +4267,10 @@ class DoubanSource                            {
           dim('year', '年代', eras), dim('sort', '排序', sorts)]
       },
       {
-        key: 'tv', title: '剧集', fixed: { mediaType: 'tv' }, dims: [
-          dim('form', '形态', tvForms), dim('type', '类型', tvTypes),
+        // 剧集形态固定「电视剧」：综艺/动漫/纪录片各有独立 tab，剧集这里不再展示形态维度。
+        // fixedForm 由本底座在 fetchFilterPage 里读回并固化进 tags，页面不感知。
+        key: 'tv', title: '剧集', fixed: { mediaType: 'tv', fixedForm: '电视剧' }, dims: [
+          dim('type', '类型', tvTypes),
           dim('region', '地区', regions), dim('year', '年代', eras), dim('sort', '排序', sorts)]
       },
       {
@@ -4315,9 +4314,9 @@ class DoubanSource                            {
       cats['类型'] = typeWord;
       tags.push(typeWord);
     }
-    // 形态/形式维度（剧集的 电视剧|综艺、综艺的 真人秀|脱口秀…）：豆瓣没有对应的
-    // selected_categories 桶，只进 tags
-    const formWord         = (payload['form'] ?? '').trim();
+    // 形态/形式维度：剧集 tab 由 fixedForm='电视剧' 固化；综艺 tab 用 form 选形式。
+    // 豆瓣没有对应的 selected_categories 桶，只进 tags。
+    const formWord         = (payload['form'] ?? payload['fixedForm'] ?? '').trim();
     if (formWord.length > 0) {
       tags.push(formWord);
     }
@@ -4336,20 +4335,32 @@ class DoubanSource                            {
     }
     // 分类档（豆瓣高分/冷门佳片/经典）已整体移除，不接收 payload['cat']。
     const sort         = payload['sort'] ?? 'T';
-    return this.recommendByWords(mediaType, cats, tags, sort, page);
+    // ★ 无筛选（默认电影 tab）：rexxar recommend 的 start=0 被榜单卡占位，实测仅 6 张
+    //   subject；FilterPage 以「满 20 条」判 hasMore → 首屏不足即判无更多，用户看到
+    //   「只有 6 个且不能加载更多」。改走 j 通道热门列表：每页稳定 20 条、page_start
+    //   真分页（实测 0/20/40 各 20 条且内容不同）。有筛选时 j 通道词表不覆盖，仍走 rexxar。
+    if (Object.keys(cats).length === 0 && tags.length === 0) {
+      const sb         = sort === 'S' ? 'vote_average.desc'
+        : sort === 'R' ? 'primary_release_date.desc' : '';
+      return this.discoverJ(mediaType, { page: page, sortBy: sb });
+    }
+    // 有筛选：rexxar 每请求夹带约 5% 榜单卡，取 40 才稳定够 20 张有效 subject。
+    return this.recommendByWords(mediaType, cats, tags, sort, page, 40);
   }
 
   /**
    * rexxar recommend 底层执行（discoverRecommend / fetchFilterPage 共用）：
    * 词已映射完毕（cats/tags），只负责请求、分页与 subject 卡片解析。
+   * fetchCount 默认 20（scroller 用）；筛选页传 40 以抵消榜单卡占位。
    */
           async recommendByWords(mediaType                , cats                        ,
-    tags          , sort        , page        )                       {
+    tags          , sort        , page        ,
+    fetchCount         = DoubanSource.PAGE_SIZE)                       {
     const type = mediaType === 'tv' ? 'tv' : 'movie';
     const qp                         = {
       'refresh': '0',
-      'start': `${(page - 1) * DoubanSource.PAGE_SIZE}`,
-      'count': `${DoubanSource.PAGE_SIZE}`,
+      'start': `${(page - 1) * fetchCount}`,
+      'count': `${fetchCount}`,
       'uncollect': 'false',
       'selected_categories': JSON.stringify(cats)
     };
