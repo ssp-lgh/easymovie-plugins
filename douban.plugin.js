@@ -1,5 +1,5 @@
 /* @easymovie-plugin-bundle 1.0.0
-{"id":"com.douban.local","version":"1.0.0","updateUrl":"https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
+{"id":"com.douban.local","version":"1.0.0","updateUrl":"https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
 @end-manifest */
 // 豆瓣插件 —— 宿主能力垫片 + id/logo 原生能力（quickjs worker 内运行）。
 // 本文件由 tools/build_douban_plugin.mjs 与「DoubanSource 机译体」拼成最终 code。
@@ -30,6 +30,7 @@ var PluginManifest = {
     englishLabel: 'Douban',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=',
     configHint: 'IMDb / TMDB 反查令牌',
+    routePriority: 20,
     configBindings: { apiKey: '|douban|apiKey', tmdbToken: '|douban|tmdbToken' }
   },
   capabilities: [
@@ -1273,7 +1274,7 @@ class PersonBlockKind {
                                                                
                                                                                             
                                                              
-                                                         
+                                                                 
  
 
 /** 典礼某奖项类目下的全部提名/获奖（如「最佳影片」→ 国王的演讲 + 其余候选） */
@@ -1580,15 +1581,14 @@ class DataSlot {
    */
   static          FILTER_SPECS = 'filter.specs';
 
-  // ---- 奖项（AwardDetailPage，双底座统一页） ----
+  // ---- 奖项（AwardDetailPage，插件能力驱动） ----
   /**
-   * 颁奖典礼详情（**上层统一槽位**，豆瓣与 TMDB 两个底座都从这里供数）。
+   * 颁奖典礼详情（统一槽位；任何声明对应能力的底座都可供数）。
    *
    * 参数按命名空间二选一（互斥，绝不猜）：
-   * - `id`（数字典礼 id，豆瓣 /ceremony/{id}，来自 TmdbAward.ceremonyId）；
-   * - `href`（TMDB 网页地址 /award/{id}/ceremony/{n}，来自 TmdbAward.ceremonyHref）。
-   * 页面会按 key 形态带 `src`（id→'douban' / href→'tmdb-api'）锁链；
-   * DataHub.execCap 也按 href/id 显式分流到对应方法，两层防线杜绝串片。
+   * - `id`（数字典礼 id，来自 TmdbAward.ceremonyId）；
+   * - `href`（网页地址，来自 TmdbAward.ceremonyHref）。
+   * `src` 由导航链从插件数据透传，来源锁定防串片；DataHub.execCap 按 href/id 分流 intent。
    */
   static          AWARD_CEREMONY = 'award.ceremony';
 }
@@ -1957,7 +1957,7 @@ class SeasonNumberParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/DoubanExtraParser.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DoubanExtraParser.ts.ref ───────────────
 /**
  * 豆瓣「详情页附加能力」的解析规则（纯函数，零依赖 → 可在 Node 里直接跑真实源码做离线测试）。
  *
@@ -2208,7 +2208,7 @@ class DoubanExtraParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/DoubanJson.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DoubanJson.ts.ref ───────────────
 /**
  * 豆瓣 JSON 安全取值 + 实体映射（2026-10-15 自 DoubanSource.ts 拆出）。
  * 为什么独立成文件：DoubanSource 与 SimklEpisodes（豆瓣底座的分集反查配套）都依赖它
@@ -2791,7 +2791,7 @@ class DoubanJson {
 
 
 
-// ─────────────── entry/src/main/ets/network/PersonInfoParser.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/PersonInfoParser.ts.ref ───────────────
 /**
  * 豆瓣影人基本信息解析（纯函数，零依赖 → Node 可直接 import 真身跑离线测试）。
  *
@@ -2997,7 +2997,7 @@ class PersonInfoParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/DoubanRoleParser.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DoubanRoleParser.ts.ref ───────────────
 /**
  * 豆瓣影人作品「职务串」解析（纯函数，零依赖 → 可在 Node 里直接跑真实源码做离线测试）。
  *
@@ -3114,7 +3114,7 @@ class DoubanRoleParser {
 
 
 
-// ─────────────── entry/src/main/ets/network/SourceTitleMatch.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/SourceTitleMatch.ts.ref ───────────────
 /**
  * 标题匹配打分（纯函数，零依赖 → 可在 Node 里跑真实源码）。
  *
@@ -3245,11 +3245,13 @@ class SourceTitleMatch {
 
 
 
-// ─────────────── entry/src/main/ets/network/SimklEpisodes.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/SimklEpisodes.ts.ref ───────────────
 
 
 
-
+// Simkl 常量（原在宿主 DoubanImdbBridge，插件化后内联到插件侧）
+var SIMKL_BASE         = 'https://api.simkl.com';
+var SIMKL_CLIENT_ID         = 'c721b22482097722a84a20ccc579cf9d232be85b9befe7b7805484d0ddbc6781';
 
 /**
  * Simkl 分集反查（2026-11-15，用户定版：豆瓣剧集分集不再用 360/TVmaze 标题匹配，
@@ -3393,7 +3395,7 @@ class SimklEpisodes {
 
 
 
-// ─────────────── entry/src/main/ets/network/CollectionSearchRank.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/CollectionSearchRank.ts.ref ───────────────
 /**
  * 豆瓣「合集（片单）搜索」的聚合排序规则（纯函数，零依赖 → 可在 Node 里直接跑真实源码做离线测试）。
  *
@@ -3657,7 +3659,7 @@ class CollectionSearchRank {
 
 
 
-// ─────────────── entry/src/main/ets/network/DiscoverSeeds.ts ───────────────
+// ─────────────── tools/fixtures/douban-native/DiscoverSeeds.ts.ref ───────────────
 /**
  * 发现页「精选合集 / 奖项」区块的**种子表**（纯数据，零依赖 → 可在 Node 离线台直接跑）。
  *
