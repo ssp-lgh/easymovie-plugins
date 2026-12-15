@@ -17,9 +17,9 @@ EasyMovie 的数据底座（TMDB / Bangumi / 豆瓣 / 短剧百科）以**插件
 
 ## 更新地址（已加 GitHub 镜像前缀）
 
-插件管理页每张卡片的「更新」按钮读取插件 manifest 的 `updateUrl`，从下列地址拉取并暂存到 `.next`，校验通过后热更新。
+App 冷启动后会非阻塞检查所有已安装插件（内置与手动导入一视同仁）：仅当远端版本严格高于本机时才暂存到 `.next` 并原子激活，同版本或更低版本不动。插件管理页每张卡片的「更新」按钮走同一套地址候选，可随时手动强制更新。
 
-四个底座的插件包均在本仓库 `main` 分支根目录，文件名一律以 `.plugin.js` 结尾；manifest 的 `updateUrl` 即下面的原始直连地址，备用 CDN 为 `https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/<文件名>`。
+四个底座的插件包均在本仓库 `main` 分支根目录，文件名一律以 `.plugin.js` 结尾。manifest 的 `updateUrl` 已设为下面的 **ghproxy 镜像**（国内优先），候选顺序依次为：镜像 → 原始直连 → `https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/<文件名>`；任一地址失败自动切换下一个。若曾用某个 URL 手动导入，该来源会被记为最高优先级。
 
 ### TMDB
 
