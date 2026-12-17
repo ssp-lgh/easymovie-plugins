@@ -1,5 +1,5 @@
-/* @easymovie-plugin-bundle 1.0.0
-{"id":"com.tmdb.local","version":"1.0.0","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/tmdb.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"TMDB","description":"TMDB 官方元数据：影视 / 影人 / 奖项 / 分季","author":"EasyMovie"},"sourceCard":{"sourceId":"tmdb-api","label":"TMDB","short":"数据最全","brand":"#01B4E4","englishLabel":"The Movie Database","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzEyM0M1MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAzMjIzOSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxLDUwLjMzNDMpIHNjYWxlKDAuMzAwOCwwLjMwMzQpIj48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB4Mj0iNTEyIiB5MT0iMjU4LjYiIHkyPSIyNTguNiIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDUxNC42KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzkwY2VhMSIvPjxzdG9wIG9mZnNldD0iLjU2IiBzdG9wLWNvbG9yPSIjM2NiZWM5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBiM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48cGF0aCBkPSJNMTQxLjIgMjU2YzAtMjcgMjEuOC00OC45IDQ4LjgtNDloLjEtLjNjMjcgMCA0OC45IDIxLjkgNDguOSA0OC45di4xYzAgMjctMjEuOSA0OC45LTQ4LjkgNDguOWguM2MtMjcgMC00OC45LTIxLjktNDguOS00OC45bTIyOC43LTg2LjdoOTFjMjcgMCA0OC45LTIxLjkgNDguOS00OC45UzQ4OCA3MS41IDQ2MSA3MS40aC05MS4xYy0yNyAwLTQ4LjkgMjEuOS00OC45IDQ4Ljl2LjFjMCAyNy4xIDIxLjkgNDguOSA0OC45IDQ4LjlNNTcuMyA0NDAuNGgxNzYuOGMyNyAwIDQ4LjktMjEuOSA0OC45LTQ4LjlzLTIxLjgtNDguOS00OC44LTQ5SDU3LjNjLTI3IDAtNDguOSAyMS45LTQ4LjkgNDguOXYuMWMuMSAyNyAyMS45IDQ4LjkgNDguOSA0OC45bTIzMi4yLTEzNS41aDE3LjNsNDAuNC05Ny44aC0yMy4xbC0yNC42IDY0LjJoLS4zTDI3NSAyMDdoLTI0LjZ6bTg5LjcgMGgyMS42VjIwN2gtMjEuNnptNjEuNCAwaDY5VjI4NWgtNDcuNHYtMTkuOWg0Mi41di0xOS45aC00Mi41VjIyN2g0NC45di0yMGgtNjYuNHpNMjcuOSAxNjkuNGgyMS42VjkwLjZoMjcuOVY3MS41SDB2MTkuMWgyNy45em04MCAwaDIxLjZ2LTQyLjNoNDEuOHY0Mi4zaDIxLjZWNzEuNWgtMjEuNlYxMDhoLTQxLjlWNzEuNUgxMDh2OTcuOXptMTE0LjEgMGg2OS4ydi0xOS45aC00Ny43di0xOS45SDI4NnYtMTkuOWgtNDIuNVY5MS40aDQ0LjlWNzEuNUgyMjJ6TTMuNSAzMDVoMjEuNHYtNzUuMWguM0w1MC4xIDMwNWgxNi4zbDI1LjctNzUuMWguM1YzMDVIMTE0di05OEg4MS41bC0yMi43IDYzLjloLS4zTDM2IDIwN0gzLjN6bTMxMCAxMzUuNWgzNWM3LjEgMCAxNC4xLTEgMjAuOS0zLjIgNi40LTIgMTIuMy01LjIgMTcuNi05LjMgNS4xLTQuMSA5LjItOS4zIDEyLjEtMTUuMiAzLjItNi41IDQuOC0xMy43IDQuOC0yMSAuMi03LjktMS40LTE1LjctNC42LTIyLjgtMi45LTYtNy4yLTExLjMtMTIuNS0xNS4zLTUuNi00LTExLjktNi44LTE4LjYtOC40LTcuMy0xLjgtMTQuOC0yLjgtMjIuMy0yLjhoLTMyLjR6bTIxLjYtNzhoMTIuN2M0LjQgMCA4LjcuNiAxMi45IDEuNyAzLjkgMS4xIDcuNSAyLjggMTAuNyA1LjIgMy4xIDIuMyA1LjUgNS4zIDcuMiA4LjggMS45IDMuOSAyLjggOC4yIDIuOCAxMi41LjEgNC44LS44IDkuNi0yLjggMTQuMS0xLjcgMy42LTQuMiA2LjgtNy40IDkuMi0zLjMgMi40LTcuMSA0LjEtMTEuMSA1LjEtNC41IDEtOS4yIDEuNi0xMy44IDEuNUgzMzV6bTEwMCA3OGg0MC4xYzQuNCAwIDguOC0uNSAxMy4xLTEuNCA0LjItLjggOC4yLTIuNCAxMS44LTQuNiAzLjUtMi4xIDYuNC00LjkgOC42LTguMyAyLjMtMy45IDMuNS04LjQgMy4zLTEyLjkgMC0zLS41LTYtMS41LTguOS0xLTIuNy0yLjQtNS4xLTQuMy03LjJzLTQuMi0zLjgtNi44LTUuMWMtMi44LTEuNC01LjctMi4zLTguOC0yLjh2LS4zYzQuOC0xLjQgOS00LjEgMTIuMy03LjggMy4yLTMuOSA0LjgtOC44IDQuNi0xMy44LjItNC41LS45LTktMy4yLTEyLjktMi4xLTMuMi00LjktNS44LTguMy03LjYtMy42LTEuOC03LjUtMy4xLTExLjUtMy42LTQuMi0uNi04LjUtLjktMTIuOC0uOWgtMzYuNXY5OC4xem0yMS42LTc5LjdoMTQuN2MxLjcgMCAzLjQuMiA1LjEuNSAxLjYuMyAzLjIuOCA0LjcgMS42IDEuNC43IDIuNiAxLjggMy40IDMuMS45IDEuNSAxLjQgMy4zIDEuMyA1IDAgMS43LS40IDMuNC0xLjIgNS0uNyAxLjQtMS44IDIuNS0zLjEgMy4zLTEuMy45LTIuOCAxLjUtNC4zIDEuOC0xLjYuNC0zLjMuNi00LjkuNmgtMTUuOXptMCAzOS4ySDQ3M2MxLjkgMCAzLjguMSA1LjcuNHMzLjguOCA1LjUgMS41IDMuMiAxLjggNC40IDMuMmMxLjIgMS42IDEuOCAzLjUgMS43IDUuNS4xIDEuOS0uNCAzLjctMS4zIDUuNC0uOCAxLjQtMiAyLjctMy40IDMuNnMtMyAxLjYtNC42IDEuOWMtMS43LjQtMy40LjUtNS4xLjZoLTE5LjR6IiBmaWxsPSJ1cmwoI2EpIi8+PC9nPjwvc3ZnPg0K","configHint":"令牌 / 语言 / 纯净模式","isDefault":true,"routePriority":10,"configBindings":{"token":"tmdbToken|tmdb-api|token","apiBase":"tmdbApiBase|tmdb-api|apiBase","lang":"tmdbLang|tmdb-api|lang","imageBase":"imageBase|tmdb-api|imageBase","pureMode":"tmdbPureMode|tmdb-api|pureMode"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.imdbId","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.scrapeResolve","media.scrapeSeasons"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["themoviedb.org","api.themoviedb.org","api.tmdb.org","www.themoviedb.org","images.tmdb.org","image.tmdb.org","douban.com","doubanio.com","qlever.dev","simkl.com"],"configSchema":[{"key":"token","type":"secret","label":"TMDB 访问令牌","description":"v4 Bearer / v3 Key","default":""},{"key":"apiBase","type":"text","label":"接口基址","description":"留空用官方接口","default":""},{"key":"imageBase","type":"text","label":"图片 CDN 基址","description":"留空用官方 CDN","default":""},{"key":"lang","type":"enum","label":"默认语言","default":"zh-CN","options":[{"value":"zh-CN","label":"中文（简体）"},{"value":"zh-TW","label":"中文（繁體）"},{"value":"en-US","label":"English"},{"value":"ja-JP","label":"日本語"},{"value":"ko-KR","label":"한국어"}]},{"key":"pureMode","type":"bool","label":"纯净模式","description":"过滤成人内容","default":true}],"paramsSchema":{"media.logo":[{"key":"id","type":"text","label":"TMDB id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"httpPolicy":{"proxyHosts":[{"host":"api.themoviedb.org","match":"suffix"},{"host":"api.tmdb.org","match":"suffix"}]},"imagePolicy":{"domains":[{"domains":[{"host":"tmdb.org","match":"suffix"},{"host":"themoviedb.org","match":"suffix"},{"host":"tmdb.nycu.moe","match":"exact"}],"candidateFamily":true,"wash":{"pattern":"(\\/t\\/p\\/)(?:w92|w154|w185|w300|w342|w500|w780|w1280|w1920|original)(\\/)","replacement":"$1w300$2"}}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.logo":3600000}},"openUrlPolicy":"allow"}
+/* @easymovie-plugin-bundle 1.0.1
+{"id":"com.tmdb.local","version":"1.0.1","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/tmdb.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"TMDB","description":"TMDB 官方元数据：影视 / 影人 / 奖项 / 分季","author":"EasyMovie"},"sourceCard":{"sourceId":"tmdb-api","label":"TMDB","short":"数据最全","brand":"#01B4E4","englishLabel":"The Movie Database","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzEyM0M1MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAzMjIzOSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxLDUwLjMzNDMpIHNjYWxlKDAuMzAwOCwwLjMwMzQpIj48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB4Mj0iNTEyIiB5MT0iMjU4LjYiIHkyPSIyNTguNiIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDUxNC42KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzkwY2VhMSIvPjxzdG9wIG9mZnNldD0iLjU2IiBzdG9wLWNvbG9yPSIjM2NiZWM5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBiM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48cGF0aCBkPSJNMTQxLjIgMjU2YzAtMjcgMjEuOC00OC45IDQ4LjgtNDloLjEtLjNjMjcgMCA0OC45IDIxLjkgNDguOSA0OC45di4xYzAgMjctMjEuOSA0OC45LTQ4LjkgNDguOWguM2MtMjcgMC00OC45LTIxLjktNDguOS00OC45bTIyOC43LTg2LjdoOTFjMjcgMCA0OC45LTIxLjkgNDguOS00OC45UzQ4OCA3MS41IDQ2MSA3MS40aC05MS4xYy0yNyAwLTQ4LjkgMjEuOS00OC45IDQ4Ljl2LjFjMCAyNy4xIDIxLjkgNDguOSA0OC45IDQ4LjlNNTcuMyA0NDAuNGgxNzYuOGMyNyAwIDQ4LjktMjEuOSA0OC45LTQ4LjlzLTIxLjgtNDguOS00OC44LTQ5SDU3LjNjLTI3IDAtNDguOSAyMS45LTQ4LjkgNDguOXYuMWMuMSAyNyAyMS45IDQ4LjkgNDguOSA0OC45bTIzMi4yLTEzNS41aDE3LjNsNDAuNC05Ny44aC0yMy4xbC0yNC42IDY0LjJoLS4zTDI3NSAyMDdoLTI0LjZ6bTg5LjcgMGgyMS42VjIwN2gtMjEuNnptNjEuNCAwaDY5VjI4NWgtNDcuNHYtMTkuOWg0Mi41di0xOS45aC00Mi41VjIyN2g0NC45di0yMGgtNjYuNHpNMjcuOSAxNjkuNGgyMS42VjkwLjZoMjcuOVY3MS41SDB2MTkuMWgyNy45em04MCAwaDIxLjZ2LTQyLjNoNDEuOHY0Mi4zaDIxLjZWNzEuNWgtMjEuNlYxMDhoLTQxLjlWNzEuNUgxMDh2OTcuOXptMTE0LjEgMGg2OS4ydi0xOS45aC00Ny43di0xOS45SDI4NnYtMTkuOWgtNDIuNVY5MS40aDQ0LjlWNzEuNUgyMjJ6TTMuNSAzMDVoMjEuNHYtNzUuMWguM0w1MC4xIDMwNWgxNi4zbDI1LjctNzUuMWguM1YzMDVIMTE0di05OEg4MS41bC0yMi43IDYzLjloLS4zTDM2IDIwN0gzLjN6bTMxMCAxMzUuNWgzNWM3LjEgMCAxNC4xLTEgMjAuOS0zLjIgNi40LTIgMTIuMy01LjIgMTcuNi05LjMgNS4xLTQuMSA5LjItOS4zIDEyLjEtMTUuMiAzLjItNi41IDQuOC0xMy43IDQuOC0yMSAuMi03LjktMS40LTE1LjctNC42LTIyLjgtMi45LTYtNy4yLTExLjMtMTIuNS0xNS4zLTUuNi00LTExLjktNi44LTE4LjYtOC40LTcuMy0xLjgtMTQuOC0yLjgtMjIuMy0yLjhoLTMyLjR6bTIxLjYtNzhoMTIuN2M0LjQgMCA4LjcuNiAxMi45IDEuNyAzLjkgMS4xIDcuNSAyLjggMTAuNyA1LjIgMy4xIDIuMyA1LjUgNS4zIDcuMiA4LjggMS45IDMuOSAyLjggOC4yIDIuOCAxMi41LjEgNC44LS44IDkuNi0yLjggMTQuMS0xLjcgMy42LTQuMiA2LjgtNy40IDkuMi0zLjMgMi40LTcuMSA0LjEtMTEuMSA1LjEtNC41IDEtOS4yIDEuNi0xMy44IDEuNUgzMzV6bTEwMCA3OGg0MC4xYzQuNCAwIDguOC0uNSAxMy4xLTEuNCA0LjItLjggOC4yLTIuNCAxMS44LTQuNiAzLjUtMi4xIDYuNC00LjkgOC42LTguMyAyLjMtMy45IDMuNS04LjQgMy4zLTEyLjkgMC0zLS41LTYtMS41LTguOS0xLTIuNy0yLjQtNS4xLTQuMy03LjJzLTQuMi0zLjgtNi44LTUuMWMtMi44LTEuNC01LjctMi4zLTguOC0yLjh2LS4zYzQuOC0xLjQgOS00LjEgMTIuMy03LjggMy4yLTMuOSA0LjgtOC44IDQuNi0xMy44LjItNC41LS45LTktMy4yLTEyLjktMi4xLTMuMi00LjktNS44LTguMy03LjYtMy42LTEuOC03LjUtMy4xLTExLjUtMy42LTQuMi0uNi04LjUtLjktMTIuOC0uOWgtMzYuNXY5OC4xem0yMS42LTc5LjdoMTQuN2MxLjcgMCAzLjQuMiA1LjEuNSAxLjYuMyAzLjIuOCA0LjcgMS42IDEuNC43IDIuNiAxLjggMy40IDMuMS45IDEuNSAxLjQgMy4zIDEuMyA1IDAgMS43LS40IDMuNC0xLjIgNS0uNyAxLjQtMS44IDIuNS0zLjEgMy4zLTEuMy45LTIuOCAxLjUtNC4zIDEuOC0xLjYuNC0zLjMuNi00LjkuNmgtMTUuOXptMCAzOS4ySDQ3M2MxLjkgMCAzLjguMSA1LjcuNHMzLjguOCA1LjUgMS41IDMuMiAxLjggNC40IDMuMmMxLjIgMS42IDEuOCAzLjUgMS43IDUuNS4xIDEuOS0uNCAzLjctMS4zIDUuNC0uOCAxLjQtMiAyLjctMy40IDMuNnMtMyAxLjYtNC42IDEuOWMtMS43LjQtMy40LjUtNS4xLjZoLTE5LjR6IiBmaWxsPSJ1cmwoI2EpIi8+PC9nPjwvc3ZnPg0K","configHint":"令牌 / 语言","isDefault":true,"routePriority":10,"configBindings":{"token":"tmdbToken|tmdb-api|token","apiBase":"tmdbApiBase|tmdb-api|apiBase","lang":"tmdbLang|tmdb-api|lang","imageBase":"imageBase|tmdb-api|imageBase","pureMode":"tmdbPureMode|tmdb-api|pureMode"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.imdbId","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.scrapeResolve","media.scrapeSeasons"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["themoviedb.org","api.themoviedb.org","api.tmdb.org","www.themoviedb.org","images.tmdb.org","image.tmdb.org","douban.com","doubanio.com","qlever.dev","simkl.com"],"configSchema":[{"key":"token","type":"secret","label":"TMDB 访问令牌","description":"v4 Bearer / v3 Key","default":""},{"key":"apiBase","type":"text","label":"接口基址","description":"留空用官方接口","default":""},{"key":"imageBase","type":"text","label":"图片 CDN 基址","description":"留空用官方 CDN","default":""},{"key":"lang","type":"enum","label":"默认语言","default":"zh-CN","options":[{"value":"zh-CN","label":"中文（简体）"},{"value":"zh-TW","label":"中文（繁體）"},{"value":"en-US","label":"English"},{"value":"ja-JP","label":"日本語"},{"value":"ko-KR","label":"한국어"}]}],"paramsSchema":{"media.logo":[{"key":"id","type":"text","label":"TMDB id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"httpPolicy":{"proxyHosts":[{"host":"api.themoviedb.org","match":"suffix"},{"host":"api.tmdb.org","match":"suffix"}]},"imagePolicy":{"domains":[{"domains":[{"host":"tmdb.org","match":"suffix"},{"host":"themoviedb.org","match":"suffix"},{"host":"tmdb.nycu.moe","match":"exact"}],"candidateFamily":true,"wash":{"pattern":"(\\/t\\/p\\/)(?:w92|w154|w185|w300|w342|w500|w780|w1280|w1920|original)(\\/)","replacement":"$1w300$2"}}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.logo":3600000}},"openUrlPolicy":"allow"}
 @end-manifest */
 // TMDB 插件 —— 宿主能力垫片 + 配置/反爬载体（quickjs worker 内运行）。
 // 本文件由 tools/build_tmdb_plugin.mjs 与 TmdbApi/TmdbApiSource 机译体拼成最终脚本。
@@ -13,7 +13,7 @@
 
 var PluginManifest = {
   id: 'com.tmdb.local',
-  version: '1.0.0',
+  version: '1.0.1',
   updateUrl: 'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js',
   updateUrls: [
     'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/tmdb.plugin.js',
@@ -31,7 +31,7 @@ var PluginManifest = {
     sourceId: 'tmdb-api', label: 'TMDB', short: '数据最全', brand: '#01B4E4',
     englishLabel: 'The Movie Database',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzEyM0M1MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAzMjIzOSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxLDUwLjMzNDMpIHNjYWxlKDAuMzAwOCwwLjMwMzQpIj48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB4Mj0iNTEyIiB5MT0iMjU4LjYiIHkyPSIyNTguNiIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDUxNC42KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzkwY2VhMSIvPjxzdG9wIG9mZnNldD0iLjU2IiBzdG9wLWNvbG9yPSIjM2NiZWM5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBiM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48cGF0aCBkPSJNMTQxLjIgMjU2YzAtMjcgMjEuOC00OC45IDQ4LjgtNDloLjEtLjNjMjcgMCA0OC45IDIxLjkgNDguOSA0OC45di4xYzAgMjctMjEuOSA0OC45LTQ4LjkgNDguOWguM2MtMjcgMC00OC45LTIxLjktNDguOS00OC45bTIyOC43LTg2LjdoOTFjMjcgMCA0OC45LTIxLjkgNDguOS00OC45UzQ4OCA3MS41IDQ2MSA3MS40aC05MS4xYy0yNyAwLTQ4LjkgMjEuOS00OC45IDQ4Ljl2LjFjMCAyNy4xIDIxLjkgNDguOSA0OC45IDQ4LjlNNTcuMyA0NDAuNGgxNzYuOGMyNyAwIDQ4LjktMjEuOSA0OC45LTQ4LjlzLTIxLjgtNDguOS00OC44LTQ5SDU3LjNjLTI3IDAtNDguOSAyMS45LTQ4LjkgNDguOXYuMWMuMSAyNyAyMS45IDQ4LjkgNDguOSA0OC45bTIzMi4yLTEzNS41aDE3LjNsNDAuNC05Ny44aC0yMy4xbC0yNC42IDY0LjJoLS4zTDI3NSAyMDdoLTI0LjZ6bTg5LjcgMGgyMS42VjIwN2gtMjEuNnptNjEuNCAwaDY5VjI4NWgtNDcuNHYtMTkuOWg0Mi41di0xOS45aC00Mi41VjIyN2g0NC45di0yMGgtNjYuNHpNMjcuOSAxNjkuNGgyMS42VjkwLjZoMjcuOVY3MS41SDB2MTkuMWgyNy45em04MCAwaDIxLjZ2LTQyLjNoNDEuOHY0Mi4zaDIxLjZWNzEuNWgtMjEuNlYxMDhoLTQxLjlWNzEuNUgxMDh2OTcuOXptMTE0LjEgMGg2OS4ydi0xOS45aC00Ny43di0xOS45SDI4NnYtMTkuOWgtNDIuNVY5MS40aDQ0LjlWNzEuNUgyMjJ6TTMuNSAzMDVoMjEuNHYtNzUuMWguM0w1MC4xIDMwNWgxNi4zbDI1LjctNzUuMWguM1YzMDVIMTE0di05OEg4MS41bC0yMi43IDYzLjloLS4zTDM2IDIwN0gzLjN6bTMxMCAxMzUuNWgzNWM3LjEgMCAxNC4xLTEgMjAuOS0zLjIgNi40LTIgMTIuMy01LjIgMTcuNi05LjMgNS4xLTQuMSA5LjItOS4zIDEyLjEtMTUuMiAzLjItNi41IDQuOC0xMy43IDQuOC0yMSAuMi03LjktMS40LTE1LjctNC42LTIyLjgtMi45LTYtNy4yLTExLjMtMTIuNS0xNS4zLTUuNi00LTExLjktNi44LTE4LjYtOC40LTcuMy0xLjgtMTQuOC0yLjgtMjIuMy0yLjhoLTMyLjR6bTIxLjYtNzhoMTIuN2M0LjQgMCA4LjcuNiAxMi45IDEuNyAzLjkgMS4xIDcuNSAyLjggMTAuNyA1LjIgMy4xIDIuMyA1LjUgNS4zIDcuMiA4LjggMS45IDMuOSAyLjggOC4yIDIuOCAxMi41LjEgNC44LS44IDkuNi0yLjggMTQuMS0xLjcgMy42LTQuMiA2LjgtNy40IDkuMi0zLjMgMi40LTcuMSA0LjEtMTEuMSA1LjEtNC41IDEtOS4yIDEuNi0xMy44IDEuNUgzMzV6bTEwMCA3OGg0MC4xYzQuNCAwIDguOC0uNSAxMy4xLTEuNCA0LjItLjggOC4yLTIuNCAxMS44LTQuNiAzLjUtMi4xIDYuNC00LjkgOC42LTguMyAyLjMtMy45IDMuNS04LjQgMy4zLTEyLjkgMC0zLS41LTYtMS41LTguOS0xLTIuNy0yLjQtNS4xLTQuMy03LjJzLTQuMi0zLjgtNi44LTUuMWMtMi44LTEuNC01LjctMi4zLTguOC0yLjh2LS4zYzQuOC0xLjQgOS00LjEgMTIuMy03LjggMy4yLTMuOSA0LjgtOC44IDQuNi0xMy44LjItNC41LS45LTktMy4yLTEyLjktMi4xLTMuMi00LjktNS44LTguMy03LjYtMy42LTEuOC03LjUtMy4xLTExLjUtMy42LTQuMi0uNi04LjUtLjktMTIuOC0uOWgtMzYuNXY5OC4xem0yMS42LTc5LjdoMTQuN2MxLjcgMCAzLjQuMiA1LjEuNSAxLjYuMyAzLjIuOCA0LjcgMS42IDEuNC43IDIuNiAxLjggMy40IDMuMS45IDEuNSAxLjQgMy4zIDEuMyA1IDAgMS43LS40IDMuNC0xLjIgNS0uNyAxLjQtMS44IDIuNS0zLjEgMy4zLTEuMy45LTIuOCAxLjUtNC4zIDEuOC0xLjYuNC0zLjMuNi00LjkuNmgtMTUuOXptMCAzOS4ySDQ3M2MxLjkgMCAzLjguMSA1LjcuNHMzLjguOCA1LjUgMS41IDMuMiAxLjggNC40IDMuMmMxLjIgMS42IDEuOCAzLjUgMS43IDUuNS4xIDEuOS0uNCAzLjctMS4zIDUuNC0uOCAxLjQtMiAyLjctMy40IDMuNnMtMyAxLjYtNC42IDEuOWMtMS43LjQtMy40LjUtNS4xLjZoLTE5LjR6IiBmaWxsPSJ1cmwoI2EpIi8+PC9nPjwvc3ZnPg0K',
-    configHint: '令牌 / 语言 / 纯净模式',
+    configHint: '令牌 / 语言',
     isDefault: true,
     routePriority: 10,
     configBindings: {
@@ -75,8 +75,8 @@ var PluginManifest = {
         { value: 'zh-CN', label: '中文（简体）' }, { value: 'zh-TW', label: '中文（繁體）' },
         { value: 'en-US', label: 'English' }, { value: 'ja-JP', label: '日本語' },
         { value: 'ko-KR', label: '한국어' }
-      ] },
-    { key: 'pureMode', type: 'bool', label: '纯净模式', description: '过滤成人内容', default: true }
+      ] }
+    // 2026-12-15 取消「纯净模式」开关：强制常开、始终过滤成人内容，不再向用户暴露。
   ],
   paramsSchema: {
     'media.logo': [
@@ -706,6 +706,9 @@ class PersonBlockKind {
                        
                           
                       
+                                                                
+                                                                          
+                        
                                                                                 
                           
                         
@@ -1835,14 +1838,12 @@ class TmdbApi {
   }
 
   /**
-   * 是否包含成人内容：纯净模式开启（tmdbPureMode=true 或缺省）= 关闭成人（include_adult=false）；
-   * 纯净模式关闭（tmdbPureMode='false'）= 开启成人（include_adult=true）。
-   * 持久化在 AppStorage('tmdbPureMode')。
+   * 是否包含成人内容：纯净模式强制常开（2026-12-15 用户定版，取消开关）。
+   * 所有请求恒带 include_adult=false，彻底屏蔽成人信息；不再读
+   * AppStorage('tmdbPureMode')，旧设备落盘的 'false' 也不再生效。
    */
           static includeAdult()         {
-    const v                     = AppStorage.get('tmdbPureMode')                      ;
-    const pure          = v ? v !== 'false' : true;
-    return pure ? 'false' : 'true';
+    return 'false';
   }
 
   /**
@@ -2057,6 +2058,10 @@ class TmdbApi {
     }
     if (params.withGenres) {
       extra['with_genres'] = params.withGenres;
+    }
+    // 2026-12-17 武侠/古装：TMDB 官方 genre 无此二类，走 keyword（wuxia=184656 / costume drama=195013）。
+    if (params.withKeywords) {
+      extra['with_keywords'] = params.withKeywords;
     }
     if (params.releaseDateGte) {
       extra[mediaType === 'tv' ? 'first_air_date.gte' : 'primary_release_date.gte'] = params.releaseDateGte;
@@ -3080,14 +3085,18 @@ class TmdbApiSource                            {
       { value: '10751', label: '家庭' }, { value: '14', label: '奇幻' }, { value: '36', label: '历史' },
       { value: '27', label: '恐怖' }, { value: '10402', label: '音乐' }, { value: '9648', label: '悬疑' },
       { value: '10749', label: '爱情' }, { value: '878', label: '科幻' }, { value: '10770', label: '电视电影' },
-      { value: '53', label: '惊悚' }, { value: '10752', label: '战争' }, { value: '37', label: '西部' }
+      { value: '53', label: '惊悚' }, { value: '10752', label: '战争' }, { value: '37', label: '西部' },
+      // 2026-12-17 武侠/古装：TMDB 官方 genre 无此二类，走 keyword（value 用 kw: 前缀与 genre id 区分）。
+      { value: 'kw:184656', label: '武侠' }, { value: 'kw:195013', label: '古装' }
     ];
     const tvGenres                     = [
       { value: '', label: '全部' }, { value: '10759', label: '动作冒险' }, { value: '35', label: '喜剧' },
       { value: '80', label: '犯罪' }, { value: '18', label: '剧情' }, { value: '9648', label: '悬疑' },
       { value: '10749', label: '爱情' }, { value: '878', label: '科幻' }, { value: '53', label: '惊悚' },
       { value: '10763', label: '新闻' }, { value: '10766', label: '肥皂剧' }, { value: '10765', label: '科幻奇幻' },
-      { value: '10768', label: '战争政治' }, { value: '10762', label: '儿童' }, { value: '10752', label: '战争' }
+      { value: '10768', label: '战争政治' }, { value: '10762', label: '儿童' }, { value: '10752', label: '战争' },
+      // 2026-12-17 武侠/古装：同电影，走 keyword（剧集端同样实测有数据：庆余年/与凤行等）。
+      { value: 'kw:184656', label: '武侠' }, { value: 'kw:195013', label: '古装' }
     ];
     const dim = (key        , title        , options                    )                => {
       return { key: key, title: title, options: options };
@@ -3163,15 +3172,23 @@ class TmdbApiSource                            {
       }
     }
     // 合并「tab 固定类型」与「用户所选类型」：只有固定→'16'；只有用户→'35'；都有→'16,35'（与）
+    // ★ 2026-12-17 武侠/古装走 keyword：picked 以 'kw:' 开头即 keyword id（如 kw:184656），
+    //   从 genre 流里摘出单列 withKeywords，避免把 'kw:184656' 塞进 with_genres 导致空结果。
     const fixed         = payload['fixedGenres'] ?? '';
     const picked         = payload['genre'] ?? '';
+    let pickedGenre         = '';
+    if (picked.indexOf('kw:') === 0) {
+      p.withKeywords = picked.substring(3);
+    } else if (picked.length > 0) {
+      pickedGenre = picked;
+    }
     let genres         = '';
-    if (fixed.length > 0 && picked.length > 0) {
-      genres = `${fixed},${picked}`;
+    if (fixed.length > 0 && pickedGenre.length > 0) {
+      genres = `${fixed},${pickedGenre}`;
     } else if (fixed.length > 0) {
       genres = fixed;
-    } else if (picked.length > 0) {
-      genres = picked;
+    } else if (pickedGenre.length > 0) {
+      genres = pickedGenre;
     }
     if (genres.length > 0) {
       p.withGenres = genres;
