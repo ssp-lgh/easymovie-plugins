@@ -1,5 +1,5 @@
-/* @easymovie-plugin-bundle 1.0.1
-{"id":"com.douban.local","version":"1.0.1","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
+/* @easymovie-plugin-bundle 1.0.2
+{"id":"com.douban.local","version":"1.0.2","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
 @end-manifest */
 // 豆瓣插件 —— 宿主能力垫片 + id/logo 原生能力（quickjs worker 内运行）。
 // 本文件由 tools/build_douban_plugin.mjs 与「DoubanSource 机译体」拼成最终 code。
@@ -11,7 +11,7 @@
 
 var PluginManifest = {
   id: 'com.douban.local',
-  version: '1.0.1',
+  version: '1.0.2',
   updateUrl: 'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
   updateUrls: [
     'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
@@ -366,47 +366,286 @@ var TmdbApi = {
   }
 };
 
-// ───────────────────────────── cookie 袋（插件自持） ─────────────────────────────
+// ───────────────────────────── cookie 袋（插件自持，带域名/路径作用域） ─────────────────────────────
 
 var COOKIE_KEY = 'cookies';
 var ID_CACHE_KEY = 'idmap';
+var ID_INFLIGHT = {};
 
-async function cookieBag() {
-  var m = await host.storage.get(COOKIE_KEY, null);
-  return (m && typeof m === 'object') ? m : {};
-}
-async function cookiesOf(hostName) {
-  var m = await cookieBag();
-  return typeof m[hostName] === 'string' ? m[hostName] : '';
-}
-async function putCookie(hostName, name, value) {
-  var m = await cookieBag();
-  var bag = {};
-  var existing = typeof m[hostName] === 'string' ? m[hostName] : '';
-  var pairs = existing.split(';');
-  for (var i = 0; i < pairs.length; i++) {
-    var p = pairs[i].indexOf('=');
-    if (p > 0) bag[pairs[i].slice(0, p).trim()] = pairs[i].slice(p + 1).trim();
+/**
+ * 旧版本按 host 存字符串；新版本存记录数组：
+ *   { name, value, domain, hostOnly, path, expires }
+ * domain 不带前导点；hostOnly=true 只对精确 host 生效，false 对子域生效。
+ * 旧数据在首次使用时转换，不丢掉用户已经过验的 Cookie。
+ */
+function legacyCookieRecords(m) {
+  var out = [];
+  var ks = Object.keys(m || {});
+  for (var i = 0; i < ks.length; i++) {
+    var host = String(ks[i] || '').toLowerCase().replace(/^\./, '');
+    var raw = m[ks[i]];
+    if (!host || typeof raw !== 'string') continue;
+    var hostOnly = String(ks[i]).charAt(0) !== '.';
+    var pairs = raw.split(';');
+    for (var j = 0; j < pairs.length; j++) {
+      var p = pairs[j].indexOf('=');
+      if (p <= 0) continue;
+      out.push({
+        name: pairs[j].slice(0, p).trim(),
+        value: pairs[j].slice(p + 1).trim(),
+        domain: host, hostOnly: hostOnly, path: '/', expires: 0
+      });
+    }
   }
-  bag[name] = value;
+  return out;
+}
+async function loadCookieJar() {
+  var v = await host.storage.get(COOKIE_KEY, null);
+  if (Array.isArray(v)) {
+    var out = [];
+    for (var i = 0; i < v.length; i++) {
+      var r = v[i];
+      if (r && typeof r === 'object' && typeof r.name === 'string' && typeof r.domain === 'string') {
+        out.push(r);
+      }
+    }
+    return out;
+  }
+  if (v && typeof v === 'object') return legacyCookieRecords(v);
+  return [];
+}
+async function saveCookieJar(list) {
+  await host.storage.set(COOKIE_KEY, list);
+}
+function cookieUrlParts(url) {
+  var hm = /^https?:\/\/([^/:?#]+)([^?#]*)/i.exec(url || '');
+  if (!hm) return { host: '', path: '/' };
+  var path = hm[2] || '/';
+  if (path.charAt(0) !== '/') path = '/' + path;
+  return { host: hm[1].toLowerCase(), path: path };
+}
+function cookieDomainMatches(rec, host) {
+  if (!rec || !rec.domain || !host) return false;
+  if (rec.hostOnly) return host === rec.domain;
+  return host === rec.domain || host.slice(-rec.domain.length - 1) === '.' + rec.domain;
+}
+function cookiePathMatches(rec, reqPath) {
+  var p = rec.path || '/';
+  if (p === '/') return true;
+  if (reqPath === p) return true;
+  if (p.charAt(p.length - 1) === '/') return reqPath.indexOf(p) === 0;
+  return reqPath.indexOf(p + '/') === 0;
+}
+function upsertCookieRecord(jar, rec) {
+  for (var i = 0; i < jar.length; i++) {
+    var old = jar[i];
+    if (old.name === rec.name && old.domain === rec.domain && old.hostOnly === rec.hostOnly
+      && (old.path || '/') === (rec.path || '/')) {
+      jar[i] = rec;
+      return;
+    }
+  }
+  jar.push(rec);
+}
+function removeCookieRecord(jar, name, domain, hostOnly, path) {
+  for (var i = jar.length - 1; i >= 0; i--) {
+    var r = jar[i];
+    if (r.name === name && r.domain === domain && r.hostOnly === hostOnly
+      && (r.path || '/') === (path || '/')) {
+      jar.splice(i, 1);
+    }
+  }
+}
+/** 拼出某个 URL 应携带的 Cookie 头；同名 Cookie 优先更精确的 host / 更长的域名与路径。 */
+async function cookieHeaderFor(url) {
+  var u = cookieUrlParts(url);
+  if (!u.host) return '';
+  var jar = await loadCookieJar();
+  var now = Date.now();
+  var picked = {};
+  var order = [];
+  for (var i = 0; i < jar.length; i++) {
+    var r = jar[i];
+    if (!r || !r.name) continue;
+    if (Number(r.expires) > 0 && Number(r.expires) <= now) continue;
+    if (!cookieDomainMatches(r, u.host) || !cookiePathMatches(r, u.path)) continue;
+    var score = (r.hostOnly ? 10000 : 0) + String(r.domain || '').length * 10 + String(r.path || '/').length;
+    var prev = picked[r.name];
+    if (!prev) order.push(r.name);
+    if (!prev || score > prev.score) picked[r.name] = { value: r.value, score: score };
+  }
   var parts = [];
-  Object.keys(bag).forEach(function (k) { parts.push(k + '=' + bag[k]); });
-  m[hostName] = parts.join('; ');
-  await host.storage.set(COOKIE_KEY, m);
+  for (var j = 0; j < order.length; j++) {
+    var name = order[j];
+    if (picked[name]) parts.push(name + '=' + picked[name].value);
+  }
+  return parts.join('; ');
+}
+/** 兼容旧调用：给出某个 host 当前可用的 Cookie 头（默认路径 /）。 */
+async function cookiesOf(hostName) {
+  var h = String(hostName || '').toLowerCase();
+  if (!h) return '';
+  return await cookieHeaderFor('https://' + h + '/');
+}
+async function putCookie(hostName, name, value, path, expires) {
+  var raw = String(hostName || '').toLowerCase();
+  if (!raw || !name) return;
+  var domainCookie = raw.charAt(0) === '.';
+  var domain = raw.replace(/^\./, '');
+  var jar = await loadCookieJar();
+  upsertCookieRecord(jar, {
+    name: name, value: String(value), domain: domain, hostOnly: !domainCookie,
+    path: path || '/', expires: Number(expires) || 0
+  });
+  await saveCookieJar(jar);
+}
+/** PluginBridge 把多值 set-cookie 以 ', ' 拼接；按「逗号后是 name=」拆，避免拆坏 Expires 日期。 */
+function splitSetCookie(raw) {
+  var text = String(raw || '');
+  var out = [];
+  var start = 0;
+  for (var i = 0; i < text.length; i++) {
+    if (text.charAt(i) !== ',') continue;
+    var rest = text.slice(i + 1);
+    var m = /^\s*[^;,=\s]+\s*=/.exec(rest);
+    if (m) {
+      out.push(text.slice(start, i).trim());
+      start = i + 1;
+    }
+  }
+  var tail = text.slice(start).trim();
+  if (tail) out.push(tail);
+  return out;
+}
+/** 解析单条 Set-Cookie，写进 jar 数组；过期/删除用 Max-Age<=0 或过去时间处理。 */
+function applySetCookie(jar, url, line) {
+  var parts = String(line || '').split(';');
+  if (parts.length === 0) return;
+  var first = parts[0];
+  var eq = first.indexOf('=');
+  if (eq <= 0) return;
+  var name = first.slice(0, eq).trim();
+  var value = first.slice(eq + 1).trim();
+  if (!name) return;
+  var u = cookieUrlParts(url);
+  if (!u.host) return;
+  var domain = u.host;
+  var hostOnly = true;
+  var path = '/';
+  var expires = 0;
+  var expired = false;
+  for (var i = 1; i < parts.length; i++) {
+    var attr = parts[i].trim();
+    if (!attr) continue;
+    var ae = attr.indexOf('=');
+    var ak = (ae >= 0 ? attr.slice(0, ae) : attr).trim().toLowerCase();
+    var av = ae >= 0 ? attr.slice(ae + 1).trim() : '';
+    if (ak === 'domain' && av) {
+      var dom = av.toLowerCase().replace(/^\./, '');
+      if (dom && (u.host === dom || u.host.slice(-dom.length - 1) === '.' + dom)) {
+        domain = dom;
+        hostOnly = false;
+      }
+    } else if (ak === 'path' && av) {
+      path = av.charAt(0) === '/' ? av : '/' + av;
+    } else if (ak === 'max-age') {
+      var sec = Number(av);
+      if (isFinite(sec)) {
+        if (sec <= 0) expired = true;
+        else expires = Date.now() + sec * 1000;
+      }
+    } else if (ak === 'expires' && av) {
+      var t = Date.parse(av);
+      if (isFinite(t)) {
+        expires = t;
+        if (t <= Date.now()) expired = true;
+      }
+    }
+  }
+  if (expired) {
+    removeCookieRecord(jar, name, domain, hostOnly, path);
+    return;
+  }
+  upsertCookieRecord(jar, {
+    name: name, value: value, domain: domain, hostOnly: hostOnly, path: path, expires: expires
+  });
 }
 async function storeCookieFromHeaders(url, headers) {
-  var hm = /^[a-zA-Z][a-zA-Z0-9+.-]*:\/\/([^/:?#]+)/.exec(url || '');
-  if (!hm || !headers) return;
-  var hostName = hm[1].toLowerCase();
-  var setCk = headers['set-cookie'] || headers['Set-Cookie'];
-  if (!setCk) return;
-  var vals = String(setCk).split(/,\s*(?=[^;,]+=)/);
-  for (var i = 0; i < vals.length; i++) {
-    var pair = vals[i].split(';')[0].trim();
-    var eq = pair.indexOf('=');
-    if (eq <= 0) continue;
-    await putCookie(hostName, pair.slice(0, eq).trim(), pair.slice(eq + 1).trim());
+  if (!headers) return;
+  var raw = headers['set-cookie'] || headers['Set-Cookie'];
+  if (!raw) return;
+  var lines = Array.isArray(raw) ? raw : splitSetCookie(raw);
+  if (lines.length === 0) return;
+  var jar = await loadCookieJar();
+  for (var i = 0; i < lines.length; i++) applySetCookie(jar, url, lines[i]);
+  await saveCookieJar(jar);
+}
+
+function headerValue(headers, name) {
+  var target = String(name || '').toLowerCase();
+  var ks = Object.keys(headers || {});
+  for (var i = 0; i < ks.length; i++) {
+    if (String(ks[i]).toLowerCase() === target) return String(headers[ks[i]] || '');
   }
+  return '';
+}
+function deleteHeader(headers, name) {
+  var target = String(name || '').toLowerCase();
+  var ks = Object.keys(headers || {});
+  for (var i = 0; i < ks.length; i++) {
+    if (String(ks[i]).toLowerCase() === target) delete headers[ks[i]];
+  }
+}
+function cloneHeaders(headers) {
+  var out = {};
+  var ks = Object.keys(headers || {});
+  for (var i = 0; i < ks.length; i++) out[ks[i]] = headers[ks[i]];
+  return out;
+}
+function resolveUrl(loc, base) {
+  try { return new URL(loc, base).toString(); } catch (_e) {
+    if (/^https?:\/\//i.test(loc)) return loc;
+    var m = /^(https?:\/\/[^/]+)/i.exec(base || '');
+    if (!m) return loc;
+    if (loc.charAt(0) === '/') return m[1] + loc;
+    return m[1] + '/' + loc;
+  }
+}
+function isRedirectStatus(status) {
+  return status === 301 || status === 302 || status === 303 || status === 307 || status === 308;
+}
+/** 逐跳请求：每跳按目标 URL 自动带作用域 Cookie、收 Set-Cookie、处理相对 Location。 */
+async function rawFollow(url, opts) {
+  var o = opts || {};
+  var method = String(o.method || 'GET').toUpperCase();
+  var body = o.body;
+  var headers = cloneHeaders(o.headers);
+  var cur = url;
+  for (var hop = 0; hop < 6; hop++) {
+    var h = cloneHeaders(headers);
+    if (!headerValue(h, 'cookie')) {
+      var ck = await cookieHeaderFor(cur);
+      if (ck) h['Cookie'] = ck;
+    }
+    var req = { method: method, headers: h, timeoutMs: o.timeoutMs || 15000 };
+    if (method !== 'GET' && method !== 'HEAD' && body !== undefined) req.body = body;
+    var r = await rawOnce(cur, req);
+    await storeCookieFromHeaders(cur, r.headers || {});
+    var status = Number(r.status) || 0;
+    var loc = headerValue(r.headers || {}, 'location');
+    if (isRedirectStatus(status) && loc) {
+      cur = resolveUrl(loc, cur);
+      if (status === 303 || ((status === 301 || status === 302) && method === 'POST')) {
+        method = 'GET';
+        body = undefined;
+        deleteHeader(headers, 'Content-Type');
+      }
+      continue;
+    }
+    r.finalUrl = cur;
+    return r;
+  }
+  throw new Error('豆瓣请求重定向次数过多');
 }
 
 // ───────────────────────────── id 三路映射（写入插件） ─────────────────────────────
@@ -435,39 +674,75 @@ function parseImdbPage(html) {
   return any ? any[0] : '';
 }
 
-/** 路① 豆瓣桌面页抓 IMDb：单跳 cookie 舞步 + 原生 PoW，全程插件自持。 */
+function htmlUnescape(s) {
+  return String(s || '').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'")
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+}
+function inputValue(html, name) {
+  var n = String(name || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  var patterns = [
+    new RegExp('<input[^>]*name=["\']' + n + '["\'][^>]*value=["\']([^"\']*)["\']', 'i'),
+    new RegExp('<input[^>]*value=["\']([^"\']*)["\'][^>]*name=["\']' + n + '["\']', 'i'),
+    new RegExp('id=["\']' + n + '["\'][^>]*value=["\']([^"\']*)["\']', 'i')
+  ];
+  for (var i = 0; i < patterns.length; i++) {
+    var m = patterns[i].exec(html || '');
+    if (m) return htmlUnescape(m[1]);
+  }
+  return '';
+}
+function formActionOf(html) {
+  var m = /<form[^>]*\baction=["']([^"']+)["']/i.exec(html || '');
+  return m ? htmlUnescape(m[1]) : '';
+}
+function looksLikeDoubanChallenge(html) {
+  var t = html || '';
+  return /id=["']tok["']/i.test(t) || /id=["']cha["']/i.test(t)
+    || /sec\.douban\.com\/c/i.test(t) || /<form[^>]*\baction=["']\/c["']/i.test(t);
+}
+
+/**
+ * 路① 豆瓣桌面页抓 IMDb。
+ * ★ 真实链路不是单跳：movie 页面先 302 到 sec.douban.com 挑战页，挑战页下发 Domain=.douban.com
+ *   的 Cookie；提交挑战后响应再下发 dbsawcv1，之后带这两个 Cookie 重访电影页才有 IMDb。
+ *   此前实现拿 302 的 body 找表单必然为空，且 cookie 袋按精确 host 存导致跨子域丢票。
+ *   现在 rawFollow 逐跳处理 Location / Set-Cookie，表单 action 从挑战页读取，POST 后一定重访。
+ */
 async function imdbFromPage(subjectId) {
   var pageUrl = 'https://movie.douban.com/subject/' + subjectId + '/';
-  var headers = { 'User-Agent': UA_DESKTOP, 'Accept-Language': 'zh-CN,zh;q=0.9' };
-  var ck = await cookiesOf('movie.douban.com');
-  if (ck) headers['Cookie'] = ck;
-  var first = await rawOnce(pageUrl, { method: 'GET', headers: headers, timeoutMs: 15000 });
-  await storeCookieFromHeaders(pageUrl, first.headers);
-  var direct = parseImdbPage(first.body || '');
+  var baseHeaders = { 'User-Agent': UA_DESKTOP, 'Accept-Language': 'zh-CN,zh;q=0.9' };
+  var first = await rawFollow(pageUrl, { method: 'GET', headers: baseHeaders, timeoutMs: 15000 });
+  var firstHtml = first.body || '';
+  var direct = parseImdbPage(firstHtml);
   if (direct) return direct;
-  var html = first.body || '';
-  if (html.indexOf('id="tok"') < 0 && html.indexOf('sec.douban.com/c') < 0) return '';
-  var cha = fieldOf(html, 'cha'), tok = fieldOf(html, 'tok'), red = fieldOf(html, 'red');
+  if (!looksLikeDoubanChallenge(firstHtml)) return '';
+  var cha = inputValue(firstHtml, 'cha');
+  var tok = inputValue(firstHtml, 'tok');
+  var red = inputValue(firstHtml, 'red');
   if (!cha || !tok || !red) return '';
-  var dm = /process\(\s*cha\s*,\s*(\d+)\s*\)/.exec(html);
+  var dm = /process\(\s*cha\s*,\s*(\d+)\s*\)/.exec(firstHtml)
+    || /difficulty\s*[:=]\s*(\d+)/i.exec(firstHtml);
   var difficulty = dm ? Number(dm[1]) : 4;
   var pow = await host.crypto.pow(cha, difficulty);
   if (!pow || !pow.ok || !(pow.nonce > 0)) return '';
   var form = 'tok=' + encodeURIComponent(tok) + '&cha=' + encodeURIComponent(cha)
     + '&sol=' + pow.nonce + '&red=' + encodeURIComponent(red);
-  var secCk = await cookiesOf('sec.douban.com');
-  var postHeaders = { 'User-Agent': UA_DESKTOP, 'Content-Type': 'application/x-www-form-urlencoded' };
-  if (secCk) postHeaders['Cookie'] = secCk;
-  await rawOnce('https://sec.douban.com/c', { method: 'POST', headers: postHeaders,
-    body: form, timeoutMs: 15000 });
-  var revisit = await rawOnce(pageUrl, { method: 'GET', headers: { 'User-Agent': UA_DESKTOP },
-    timeoutMs: 15000 });
-  await storeCookieFromHeaders(pageUrl, revisit.headers);
-  var combined = [await cookiesOf('sec.douban.com'), await cookiesOf('movie.douban.com')]
-    .filter(function (x) { return !!x; }).join('; ');
-  var h2 = { 'User-Agent': UA_DESKTOP, 'Accept-Language': 'zh-CN,zh;q=0.9' };
-  if (combined) h2['Cookie'] = combined;
-  var second = await rawOnce(pageUrl, { method: 'GET', headers: h2, timeoutMs: 15000 });
+  var action = formActionOf(firstHtml) || '/c';
+  var postUrl = resolveUrl(action, first.finalUrl || pageUrl);
+  var postHeaders = {
+    'User-Agent': UA_DESKTOP,
+    'Content-Type': 'application/x-www-form-urlencoded',
+    'Origin': 'https://sec.douban.com',
+    'Referer': first.finalUrl || postUrl
+  };
+  try {
+    var posted = await rawFollow(postUrl, { method: 'POST', headers: postHeaders, body: form, timeoutMs: 15000 });
+    var got = parseImdbPage(posted.body || '');
+    if (got) return got;
+  } catch (_e) {
+    // POST 响应可能 302 回挑战页；Cookie 已落袋，继续重访电影页验证，不因跟跳失败放弃。
+  }
+  var second = await rawFollow(pageUrl, { method: 'GET', headers: baseHeaders, timeoutMs: 15000 });
   return parseImdbPage(second.body || '');
 }
 
@@ -557,27 +832,65 @@ async function doubanIdFromTmdb(tmdbId) {
   return 0;
 }
 
-/** 聚合：豆瓣 id → {imdbId,tmdbId}（缓存 + 网页/Simkl 与 Wikidata 竞速）。 */
+var IDMAP_WRITE_CHAIN = Promise.resolve();
+/** 串行合并写入，避免详情/logo/平台并发解析时互相覆盖刚拿到的映射。 */
+function persistIdEntry(key, imdb, tmdb) {
+  IDMAP_WRITE_CHAIN = IDMAP_WRITE_CHAIN.then(async function () {
+    var m = await loadIdMap();
+    var prev = (m[key] && typeof m[key] === 'object') ? m[key] : {};
+    var nextImdb = imdb || prev.imdb || '';
+    var nextTmdb = tmdb > 0 ? tmdb : (Number(prev.tmdb) || 0);
+    if (prev.imdb !== nextImdb || Number(prev.tmdb || 0) !== nextTmdb) {
+      m[key] = { imdb: nextImdb, tmdb: nextTmdb };
+      await saveIdMap(m);
+    }
+  }).catch(function () { /* 持久化失败不阻断本次返回 */ });
+  return IDMAP_WRITE_CHAIN;
+}
+
+/** 聚合：豆瓣 id → {imdbId,tmdbId}（缓存 + 网页/Simkl 与 Wikidata 独立结算，保留部分成功）。 */
 async function resolveIds(doubanId) {
   if (!(doubanId > 0)) return { imdbId: '', tmdbId: 0 };
+  var key = String(doubanId);
+  if (ID_INFLIGHT[key]) return ID_INFLIGHT[key];
+  var task = resolveIdsCore(doubanId).then(function (r) {
+    delete ID_INFLIGHT[key];
+    return r;
+  }, function (e) {
+    delete ID_INFLIGHT[key];
+    throw e;
+  });
+  ID_INFLIGHT[key] = task;
+  return task;
+}
+async function resolveIdsCore(doubanId) {
+  var key = String(doubanId);
   var map = await loadIdMap();
-  var hit = map[String(doubanId)];
-  if (hit && typeof hit === 'object' && (hit.imdb || hit.tmdb > 0)) {
-    return { imdbId: hit.imdb || '', tmdbId: Number(hit.tmdb) || 0 };
+  var hit = map[key];
+  var cachedImdb = (hit && typeof hit === 'object' && typeof hit.imdb === 'string') ? hit.imdb : '';
+  var cachedTmdb = (hit && typeof hit === 'object') ? (Number(hit.tmdb) || 0) : 0;
+  if (cachedImdb && cachedTmdb > 0) {
+    return { imdbId: cachedImdb, tmdbId: cachedTmdb };
   }
-  var pageP = imdbFromPage(doubanId).then(async function (imdb) {
-    return { imdbId: imdb, tmdbId: imdb ? await tmdbFromSimkl(imdb) : 0 };
-  }).catch(function () { return { imdbId: '', tmdbId: 0 }; });
+  // 页面路与 Wikidata 路各自兜错，任何一路失败都不清空另一路的结果。
+  var pageImdbP = cachedImdb
+    ? Promise.resolve(cachedImdb)
+    : imdbFromPage(doubanId).catch(function () { return ''; });
+  var simklP = pageImdbP.then(function (imdb) {
+    if (!imdb || cachedTmdb > 0) return cachedTmdb;
+    return tmdbFromSimkl(imdb).catch(function () { return 0; });
+  });
   var wdP = wikidataIds(doubanId).catch(function () { return { imdbId: '', tmdbId: 0 }; });
-  var results = await Promise.all([pageP, wdP]);
-  var a = results[0], b = results[1];
+  var rs = await Promise.all([pageImdbP, simklP, wdP]);
+  var pageImdb = rs[0] || '';
+  var simklTmdb = Number(rs[1]) || 0;
+  var wd = rs[2] || { imdbId: '', tmdbId: 0 };
   var out = {
-    imdbId: a.imdbId || b.imdbId,
-    tmdbId: a.tmdbId > 0 ? a.tmdbId : b.tmdbId
+    imdbId: pageImdb || cachedImdb || wd.imdbId || '',
+    tmdbId: cachedTmdb > 0 ? cachedTmdb : (simklTmdb > 0 ? simklTmdb : (Number(wd.tmdbId) || 0))
   };
   if (out.imdbId || out.tmdbId > 0) {
-    map[String(doubanId)] = { imdb: out.imdbId, tmdb: out.tmdbId };
-    await saveIdMap(map);
+    await persistIdEntry(key, out.imdbId, out.tmdbId);
   }
   return out;
 }
