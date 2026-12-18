@@ -1,5 +1,5 @@
-/* @easymovie-plugin-bundle 1.0.2
-{"id":"com.douban.local","version":"1.0.2","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
+/* @easymovie-plugin-bundle 1.0.3
+{"id":"com.douban.local","version":"1.0.3","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"tmdbToken|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
 @end-manifest */
 // 豆瓣插件 —— 宿主能力垫片 + id/logo 原生能力（quickjs worker 内运行）。
 // 本文件由 tools/build_douban_plugin.mjs 与「DoubanSource 机译体」拼成最终 code。
@@ -11,7 +11,7 @@
 
 var PluginManifest = {
   id: 'com.douban.local',
-  version: '1.0.2',
+  version: '1.0.3',
   updateUrl: 'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
   updateUrls: [
     'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
@@ -32,7 +32,7 @@ var PluginManifest = {
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=',
     configHint: 'IMDb / TMDB 反查令牌',
     routePriority: 20,
-    configBindings: { apiKey: '|douban|apiKey', tmdbToken: '|douban|tmdbToken' }
+    configBindings: { apiKey: '|douban|apiKey', tmdbToken: 'tmdbToken|douban|tmdbToken' }
   },
   capabilities: [
     'config.apply', 'capabilities.refresh',
@@ -278,17 +278,39 @@ var HttpClient = {
 
 /** 机译体里的 ConcurrentPool 直接用宿主实现即可（本文件不重复定义）。 */
 
+var TMDB_API_BASE = 'https://api.themoviedb.org';
+/** TMDB 鉴权双形态：v4 JWT 走 Bearer，v3 API Key 走查询参数。 */
+function tmdbIsBearer() {
+  return String(tmdbToken || '').trim().indexOf('eyJ') === 0;
+}
+function tmdbUrl(path) {
+  var token = String(tmdbToken || '').trim();
+  if (token.length === 0 || tmdbIsBearer()) return TMDB_API_BASE + path;
+  return TMDB_API_BASE + path + (path.indexOf('?') >= 0 ? '&' : '?')
+    + 'api_key=' + encodeURIComponent(token);
+}
+function tmdbHeaders(extra) {
+  var out = { 'Accept': 'application/json' };
+  var token = String(tmdbToken || '').trim();
+  if (tmdbIsBearer()) out['Authorization'] = 'Bearer ' + token;
+  if (extra && typeof extra === 'object') {
+    var ks = Object.keys(extra);
+    for (var i = 0; i < ks.length; i++) out[ks[i]] = extra[ks[i]];
+  }
+  return out;
+}
+
 var TmdbApi = {
-  hasKey: function () { return tmdbToken.length > 0; },
+  hasKey: function () { return String(tmdbToken || '').trim().length > 0; },
   /**
    * 大/小 logo 选档：variant='small' 优先 svg（矢量小图最锐）→ png → jpg；
    * variant='large' 优先 png → jpg → svg（端侧 ImageKnife 对 svg 支持较弱，大图让位位图）。
    * 返回 App 既有协议负载 `相对路径|宽高比`，路径后缀天然带 svg/png/jpg 三格式。
    */
   getLogoUrl: async function (mediaType, id, origLang, variant) {
-    var url = 'https://api.themoviedb.org/3/' + mediaType + '/' + id + '/images?api_key='
-      + encodeURIComponent(tmdbToken);
-    var r = await fetchOverseas(url, 'GET', { 'User-Agent': 'EasyMovie/1.0' }, '', 12000);
+    var url = tmdbUrl('/3/' + mediaType + '/' + id + '/images');
+    var r = await fetchOverseas(url, 'GET',
+      tmdbHeaders({ 'User-Agent': 'EasyMovie/1.0' }), '', 12000);
     var e = hostErr(r, 'TMDB images 失败');
     if (e) throw e;
     var d = JSON.parse(r.body || '{}');
@@ -325,8 +347,8 @@ var TmdbApi = {
     return '';
   },
   getTvNetworks: async function (id) {
-    var url = 'https://api.themoviedb.org/3/tv/' + id + '?api_key=' + encodeURIComponent(tmdbToken);
-    var r = await fetchOverseas(url, 'GET', {}, '', 12000);
+    var url = tmdbUrl('/3/tv/' + id);
+    var r = await fetchOverseas(url, 'GET', tmdbHeaders({ 'User-Agent': 'EasyMovie/1.0' }), '', 12000);
     var e = hostErr(r, 'TMDB tv 失败');
     if (e) throw e;
     var d = JSON.parse(r.body || '{}');
@@ -338,9 +360,8 @@ var TmdbApi = {
     return out;
   },
   getWatchProviders: async function (mediaType, id) {
-    var url = 'https://api.themoviedb.org/3/' + mediaType + '/' + id
-      + '/watch/providers?api_key=' + encodeURIComponent(tmdbToken);
-    var r = await fetchOverseas(url, 'GET', {}, '', 12000);
+    var url = tmdbUrl('/3/' + mediaType + '/' + id + '/watch/providers');
+    var r = await fetchOverseas(url, 'GET', tmdbHeaders({ 'User-Agent': 'EasyMovie/1.0' }), '', 12000);
     var e = hostErr(r, 'TMDB providers 失败');
     if (e) throw e;
     var d = JSON.parse(r.body || '{}');
@@ -749,8 +770,8 @@ async function imdbFromPage(subjectId) {
 /** 路② Simkl：imdb → simkl id → tmdb id */
 async function tmdbFromSimkl(imdb) {
   if (!imdb) return 0;
-  var suffix = '&client_id=' + SIMKL_CLIENT_ID + '&app-name=easymovie&app-version=1.0';
-  var sr = await fetchOverseas(SIMKL_BASE + '/search/id?imdb=' + encodeURIComponent(imdb) + suffix,
+  var query = 'client_id=' + SIMKL_CLIENT_ID + '&app-name=easymovie&app-version=1.0';
+  var sr = await fetchOverseas(SIMKL_BASE + '/search/id?imdb=' + encodeURIComponent(imdb) + '&' + query,
     'GET', { 'User-Agent': 'EasyMovie/1.0 (douban-imdb bridge)' }, '', 12000);
   var e = hostErr(sr, 'Simkl 失败');
   if (e) throw e;
@@ -761,7 +782,7 @@ async function tmdbFromSimkl(imdb) {
   var simklId = Number(ids.simkl);
   if (!(simklId > 0)) return 0;
   var kind = first.type === 'movie' ? 'movies' : (first.type === 'anime' ? 'anime' : 'tv');
-  var dr = await fetchOverseas(SIMKL_BASE + '/' + kind + '/' + simklId + suffix,
+  var dr = await fetchOverseas(SIMKL_BASE + '/' + kind + '/' + simklId + '?' + query,
     'GET', { 'User-Agent': 'EasyMovie/1.0 (douban-imdb bridge)' }, '', 12000);
   e = hostErr(dr, 'Simkl detail 失败');
   if (e) throw e;
