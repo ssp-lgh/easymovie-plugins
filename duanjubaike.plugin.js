@@ -1,5 +1,5 @@
-/* @easymovie-plugin-bundle 1.0.0
-{"id":"com.duanjubaike.local","version":"1.0.0","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/duanjubaike.plugin.js"],"abi":1,"contentKind":"short","display":{"name":"短剧百科","description":"短剧百科：搜索 / 详情 / 热评 / 榜单","author":"EasyMovie"},"sourceCard":{"sourceId":"duanjubaike","label":"短剧百科","short":"全网短剧","brand":"#E8654A","englishLabel":"DuanjuBaike","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzM0M0M0MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzIwMjcyRSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0LDU0KSBzY2FsZSgwLjkyNSwwLjkyNSkiPjxkZWZzPjxjbGlwUGF0aCBpZD0iZGMiPjxwYXRoIGQ9Ik01NyA0Qzc2IDMgOTMgMTQgMTExIDI1QzEzOSA0MiAxNTggNTcgMTU4IDgyQzE1OCAxMDggMTM0IDEzMSAxMDMgMTQ3Qzc0IDE2MyA0MyAxNjEgMjMgMTQ1QzYgMTMxIDEgMTEwIDEgODZDMSA1NyA4IDMyIDI1IDE2QzM1IDcgNDYgMyA1NyA0WiBNNjIgNDVDNTUgNDEgNDkgNDUgNDUgNTRDMzggNjggMzcgODkgNDIgMTA0QzQ1IDExNSA1MSAxMTggNTkgMTE0Qzc2IDEwNiA5NiA5NCAxMDkgODJDMTE0IDc3IDExMSA3MSAxMDUgNjdDOTEgNTcgNzUgNDkgNjIgNDVaIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L2NsaXBQYXRoPjxyYWRpYWxHcmFkaWVudCBpZD0iZHkiIGN4PSIuNDIiIGN5PSIuMDMiIHI9Ii44NyI+PHN0b3Agc3RvcC1jb2xvcj0iI0Y4Qzc1RiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Y4Qzc1RiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImR0IiBjeD0iMS4wMiIgY3k9Ii4zOSIgcj0iLjY1Ij48c3RvcCBzdG9wLWNvbG9yPSIjNzZDMUFEIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNzZDMUFEIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48ZyBjbGlwLXBhdGg9InVybCgjZGMpIj48cGF0aCBkPSJNNTcgNEM3NiAzIDkzIDE0IDExMSAyNUMxMzkgNDIgMTU4IDU3IDE1OCA4MkMxNTggMTA4IDEzNCAxMzEgMTAzIDE0N0M3NCAxNjMgNDMgMTYxIDIzIDE0NUM2IDEzMSAxIDExMCAxIDg2QzEgNTcgOCAzMiAyNSAxNkMzNSA3IDQ2IDMgNTcgNFogTTYyIDQ1QzU1IDQxIDQ5IDQ1IDQ1IDU0QzM4IDY4IDM3IDg5IDQyIDEwNEM0NSAxMTUgNTEgMTE4IDU5IDExNEM3NiAxMDYgOTYgOTQgMTA5IDgyQzExNCA3NyAxMTEgNzEgMTA1IDY3QzkxIDU3IDc1IDQ5IDYyIDQ1WiIgZmlsbD0iI0Y3NkUxNSIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9InVybCgjZHkpIi8+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9InVybCgjZHQpIi8+PC9nPjwvZz48L3N2Zz4NCg==","configHint":"该插件无配置项","routePriority":100,"configBindings":{}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.search","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personDetail","media.personCredits","media.personPhotos","media.recommendations","media.posters","media.backdrops","media.comments","media.sections","media.section","media.filters","media.detailBlocks","media.personBlocks","media.searchTabs","media.capabilities"],"blockKinds":["mediaRow","chart","filterPanel"],"hostAllowlist":["duanjubaike.org"],"configSchema":[],"paramsSchema":{"media.search":[{"key":"q","type":"text","label":"关键词","required":true}],"media.detail":[{"key":"id","type":"text","label":"短剧 ID","required":true}],"media.comments":[{"key":"id","type":"text","label":"短剧 ID","required":true}]},"runtime":{"timeoutMs":25000,"maxPageSize":30,"cacheTtlMs":{"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.detail":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"duanjubaike.org","match":"suffix"}],"headers":{"Referer":"https://duanjubaike.org/"}}]},"openUrlPolicy":"allow"}
+/* @easymovie-plugin-bundle 1.0.1
+{"id":"com.duanjubaike.local","version":"1.0.1","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/duanjubaike.plugin.js"],"abi":1,"catalogApi":2,"contentKind":"short","display":{"name":"短剧百科","description":"短剧百科：搜索 / 详情 / 热评 / 榜单","author":"EasyMovie"},"sourceCard":{"sourceId":"duanjubaike","label":"短剧百科","short":"全网短剧","brand":"#E8654A","englishLabel":"DuanjuBaike","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzM0M0M0MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzIwMjcyRSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0LDU0KSBzY2FsZSgwLjkyNSwwLjkyNSkiPjxkZWZzPjxjbGlwUGF0aCBpZD0iZGMiPjxwYXRoIGQ9Ik01NyA0Qzc2IDMgOTMgMTQgMTExIDI1QzEzOSA0MiAxNTggNTcgMTU4IDgyQzE1OCAxMDggMTM0IDEzMSAxMDMgMTQ3Qzc0IDE2MyA0MyAxNjEgMjMgMTQ1QzYgMTMxIDEgMTEwIDEgODZDMSA1NyA4IDMyIDI1IDE2QzM1IDcgNDYgMyA1NyA0WiBNNjIgNDVDNTUgNDEgNDkgNDUgNDUgNTRDMzggNjggMzcgODkgNDIgMTA0QzQ1IDExNSA1MSAxMTggNTkgMTE0Qzc2IDEwNiA5NiA5NCAxMDkgODJDMTE0IDc3IDExMSA3MSAxMDUgNjdDOTEgNTcgNzUgNDkgNjIgNDVaIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L2NsaXBQYXRoPjxyYWRpYWxHcmFkaWVudCBpZD0iZHkiIGN4PSIuNDIiIGN5PSIuMDMiIHI9Ii44NyI+PHN0b3Agc3RvcC1jb2xvcj0iI0Y4Qzc1RiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Y4Qzc1RiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImR0IiBjeD0iMS4wMiIgY3k9Ii4zOSIgcj0iLjY1Ij48c3RvcCBzdG9wLWNvbG9yPSIjNzZDMUFEIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNzZDMUFEIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48ZyBjbGlwLXBhdGg9InVybCgjZGMpIj48cGF0aCBkPSJNNTcgNEM3NiAzIDkzIDE0IDExMSAyNUMxMzkgNDIgMTU4IDU3IDE1OCA4MkMxNTggMTA4IDEzNCAxMzEgMTAzIDE0N0M3NCAxNjMgNDMgMTYxIDIzIDE0NUM2IDEzMSAxIDExMCAxIDg2QzEgNTcgOCAzMiAyNSAxNkMzNSA3IDQ2IDMgNTcgNFogTTYyIDQ1QzU1IDQxIDQ5IDQ1IDQ1IDU0QzM4IDY4IDM3IDg5IDQyIDEwNEM0NSAxMTUgNTEgMTE4IDU5IDExNEM3NiAxMDYgOTYgOTQgMTA5IDgyQzExNCA3NyAxMTEgNzEgMTA1IDY3QzkxIDU3IDc1IDQ5IDYyIDQ1WiIgZmlsbD0iI0Y3NkUxNSIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9InVybCgjZHkpIi8+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9InVybCgjZHQpIi8+PC9nPjwvZz48L3N2Zz4NCg==","configHint":"该插件无配置项","routePriority":100,"configBindings":{}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.search","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personDetail","media.personCredits","media.personPhotos","media.recommendations","media.posters","media.backdrops","media.comments","media.sections","media.section","media.filters","media.detailBlocks","media.personBlocks","media.searchTabs","media.capabilities"],"blockKinds":["mediaRow","chart","filterPanel"],"hostAllowlist":["duanjubaike.org"],"configSchema":[],"paramsSchema":{"media.search":[{"key":"q","type":"text","label":"关键词","required":true}],"media.detail":[{"key":"id","type":"text","label":"短剧 ID","required":true}],"media.comments":[{"key":"id","type":"text","label":"短剧 ID","required":true}]},"runtime":{"timeoutMs":25000,"maxPageSize":30,"cacheTtlMs":{"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.detail":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"duanjubaike.org","match":"suffix"}],"headers":{"Referer":"https://duanjubaike.org/"}}]},"openUrlPolicy":"allow"}
 @end-manifest */
 // 短剧百科插件 —— 宿主能力垫片 + manifest（quickjs worker 内运行）。
 // 本文件由 tools/build_duanju_plugin.mjs 与「ShortDramaSource / ShortDramaDataSource 机译体」
@@ -13,7 +13,7 @@
 
 var PluginManifest = {
   id: 'com.duanjubaike.local',
-  version: '1.0.0',
+  version: '1.0.1',
   updateUrl: 'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js',
   updateUrls: [
     'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/duanjubaike.plugin.js',
@@ -21,6 +21,7 @@ var PluginManifest = {
     'https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/duanjubaike.plugin.js'
   ],
   abi: 1,
+  catalogApi: 2,
   contentKind: 'short',
   display: {
     name: '短剧百科',
@@ -171,6 +172,7 @@ class ScrollerFetch {
  * - 新增 ui 渲染建议。
  */
                        
+                         
                                      
               
                                  
@@ -210,7 +212,7 @@ class ScrollerFetch {
               
                     
                
-                     
+                            
                       
  
 
@@ -269,6 +271,7 @@ class SearchTabKey {
 
 /** 筛选页的顶部分类 tab（如「电影」「剧集」） */
                          
+                           
                                                                   
               
                
@@ -307,6 +310,8 @@ class DetailBlockKind {
   static          POSTERS = 'posters';
   /** 剧照条带（预览+全部弹窗） */
   static          BACKDROPS = 'backdrops';
+  /** 预告片列表（横滑卡 + 点击播放；仅声明 media.trailers 的底座下发） */
+  static          TRAILERS = 'trailers';
   /** 猜你喜欢（横滑推荐列；无推荐端点的底座不下发） */
   static          RECS = 'recs';
   /** 奖项提名（纵向列表；无奖项概念的底座不下发） */
@@ -380,6 +385,8 @@ class PersonBlockKind {
                      
              
                   
+                       
+                          
                 
                         
                             
@@ -432,6 +439,9 @@ class PersonBlockKind {
                        
                           
                       
+                                                                
+                                                                          
+                        
                                                                                 
                           
                         
@@ -618,6 +628,7 @@ class PersonBlockKind {
  
 
 /** 精选专题简要信息（发现页专题卡片） */
+                          
                           
               
                
@@ -850,6 +861,29 @@ class PersonBlockKind {
  
 
 /**
+ * 预告片统一契约（2026-12-24）：由声明 media.trailers 能力的底座下发，
+ * 发现页建筑大屏消费；宿主不认识任何具体站点，只按 directUrl/代理模板裁决可播直链。
+ */
+                       
+                                            
+              
+                                    
+                
+                                                   
+               
+                                                 
+               
+               
+                    
+                                   
+                   
+                      
+                
+                                        
+                    
+ 
+
+/**
  * 播放平台（2026-11-28）：本片在哪些流媒体平台可看（watch provider）。
  * 数据来源 TMDB /{type}/{id}/watch/providers（区域挑选在源侧收口）；
  * logoPath 是 TMDB 图床**相对路径**（/xxx.jpg）——与 logo 负载同口径，
@@ -974,6 +1008,7 @@ class DataSlot {
    * 发现页板块清单：同 HOME_SECTIONS，固定区为 banner（discover.trending.all）+ 演员。
    */
   static          DISCOVER_SECTIONS = 'discover.sections';
+  static          SHORT_SECTIONS = 'short.sections';
   /**
    * 板块数据执行：按 DataParams.section（整包 SectionSpec）取该板块的数据列表。
    *
@@ -1006,7 +1041,6 @@ class DataSlot {
    */
   static          DISCOVER_CAST = 'discover.cast';
   static          DISCOVER_SEARCH = 'discover.search';
-
   // ---- 详情（DetailPage） ----
   static          DETAIL_MAIN = 'detail.main';
   static          DETAIL_CREDITS = 'detail.credits';
@@ -1015,6 +1049,12 @@ class DataSlot {
   static          DETAIL_RECOMMENDATIONS = 'detail.recommendations';
   static          DETAIL_POSTERS = 'detail.posters';
   static          DETAIL_BACKDROPS = 'detail.backdrops';
+  /**
+   * 详情页预告片列表（TrailerClip[]，可选辅助能力；id 型槽位限定同命名空间）。
+   * ★ 不作为主数据获取：页面独立延迟取数，RouteTable 标 auxiliary=true（不计熔断/不重试），
+   *   底层插件调用走 lane='isolated' peer 引擎，任何底座的预告片慢/失败都不影响详情主数据。
+   */
+  static          DETAIL_TRAILERS = 'detail.trailers';
   static          DETAIL_AWARDS = 'detail.awards';
   /**
    * 相关合集（豆瓣 doulist 列表 → App 内以「合集」消费）。
@@ -1165,6 +1205,8 @@ class DataCap {
   static          PROVIDERS = 'providers';
   static          POSTERS = 'posters';
   static          BACKDROPS = 'backdrops';
+  /** 预告片能力短名（media.trailers）；槽位名见 DataSlot.TRAILERS */
+  static          TRAILERS = 'trailers';
 }
 
 /**
@@ -1184,6 +1226,7 @@ class DataCap {
               
                   
                  
+                                         
                   
                             
      
@@ -2547,6 +2590,10 @@ class ShortDramaDataSource                            {
 
   /** 筛选页 tab 清单：全部 / 真人 / AI / 爽剧 四类 + 排序、类型两维度 */
   async pageFilters()                           {
+    return this.filterSpecs();
+  }
+
+  filterSpecs()                  {
     const tabs                  = [
       { key: 'all', title: '全部短剧', dims: [sortDim(), tagDim()] },
       { key: 'live', title: '真人短剧', dims: [sortDim(), tagDim()], fixed: { 'kind': 'live' } },
@@ -2916,3 +2963,107 @@ async function invoke(request) {
   }
 }
 
+// Flat catalog entry for short drama. The legacy dispatcher remains available.
+var PluginCatalog = (function () {
+  function item(row, type) {
+    return { id: String(row.id), type: type || 'tv', title: row.title || row.name,
+      summary: row.overview || row.biography, image: row.posterPath || row.profilePath,
+      backdrop: row.backdropPath, originalTitle: row.originalTitle, releaseDate: row.releaseDate,
+      rating: row.voteAverage };
+  }
+
+  var categories = __source.filterSpecs();
+  var videoLists = [
+    { id: 'hot', name: '热门短剧', path: 'top' },
+    { id: 'live', name: '热门真人短剧', category: 'live' },
+    { id: 'feelgood', name: '爽剧精选', category: 'feelgood' },
+    { id: 'top-score', name: '口碑高分' },
+    { id: 'ai', name: 'AI 短剧', category: 'ai' },
+    { id: 'all', name: '全部短剧', category: 'all' }
+  ];
+
+  function categoryFor(id) {
+    return categories.find(function (category) { return category.key === id; });
+  }
+
+  function fields(category) {
+    return category.dims.map(function (dim) { return { key: dim.key, label: dim.title, options: dim.options }; });
+  }
+
+  function page(items, n, hasMore) {
+    return { data: items.map(function (row) { return item(row); }), nextCursor: hasMore ? String(n + 1) : undefined };
+  }
+
+  async function filter(id, query) {
+    var n = pageNo(query.cursor);
+    var category = categoryFor(id);
+    var result = await ShortDramaDataSource.fetchFilterPage(Object.assign({}, query.filters, category.fixed, { page: String(n) }));
+    return page(result, n, id !== 'feelgood' && result.length >= 30);
+  }
+
+  async function loadList(id, query) {
+    if (id === 'charts') {
+      var charts = await ShortDramaDataSource.rankCharts();
+      return { data: charts.map(function (chart) {
+        return { id: chart.key, title: chart.name, type: 'chart', detail: false,
+          entries: chart.items.map(function (row) { return { rank: row.rank, item: item(row.movie) }; }) };
+      }) };
+    }
+    if (id === 'top-score') return page(await ShortDramaDataSource.topScoreList(), 1, false);
+    var list = videoLists.find(function (row) { return row.id === id; });
+    if (list.path) return page((await ShortDramaSource.fetchPath(list.path, 1)).map(ShortDramaDataSource.toMovie), 1, false);
+    return await filter(list.category, query);
+  }
+
+  async function loadDetail(ref) {
+    var id = Number(ref.id);
+    if (ref.type === 'person') return { item: item(await __source.fetchPersonDetail(id), 'person'), parts: [] };
+    var detail = await __source.getDetail('tv', id);
+    return { item: item(detail), genres: detail.genres.map(function (row) { return row.name; }),
+      parts: ['seasons', 'episodes', 'cast', 'posters', 'comments', 'recommendations'] };
+  }
+
+  async function loadDetailPart(ref, part, query) {
+    var id = Number(ref.id);
+    switch (part) {
+      case 'cast': return { data: (await __source.getCredits('tv', id)).cast.map(function (row) {
+        return { item: item(row, 'person'), role: row.character };
+      }) };
+      case 'seasons': return { data: (await __source.getSeasons(id)).map(function (row) {
+        return { seasonNumber: row.seasonNumber, episodeCount: row.episodeCount, title: row.name,
+          text: row.overview, image: row.posterPath, baseTitle: row.baseTitle,
+          item: row.scopeId ? { id: String(row.scopeId), type: 'tv', title: row.name } : undefined };
+      }) };
+      case 'episodes': return { data: (await __source.getSeasonEpisodes(id, query.season ?? 1)).map(function (row) {
+        return { episodeNumber: row.episodeNumber, title: row.name, text: row.overview, image: row.stillPath, date: row.airDate };
+      }) };
+      case 'posters': return { data: (await __source.getPosters('tv', id)).map(function (row) {
+        return { image: row.path, aspectRatio: row.aspectRatio };
+      }) };
+      case 'comments': return { data: (await __source.getComments('tv', id)).map(function (row) {
+        return { id: row.id, title: row.title, author: row.author, text: row.content, image: row.avatar,
+          date: row.date, rating: row.rating, likes: row.likes };
+      }) };
+      case 'recommendations': return { data: (await __source.getRecommendations('tv', id)).map(function (row) {
+        return { item: item(row) };
+      }) };
+      default: throw new Error('未知的短剧百科详情项');
+    }
+  }
+
+  return {
+    lists: videoLists.map(function (list) {
+      return { id: list.id, name: list.name, type: 'tv', filters: list.category ? fields(categoryFor(list.category)) : [] };
+    }).concat([{ id: 'charts', name: '热播榜', type: 'chart' }]),
+    filterCategories: categories.map(function (category) {
+      return { id: category.key, name: category.title, type: 'tv', filters: fields(category) };
+    }),
+    searchTypes: [{ value: 'tv', label: '短剧' }],
+    loadList: loadList, filter: filter, loadDetail: loadDetail, loadDetailPart: loadDetailPart,
+    search: async function (query) {
+      var n = pageNo(query.cursor);
+      var result = await __source.search(query.keyword, n);
+      return page(result.results, n, n < result.totalPages);
+    }
+  };
+})();

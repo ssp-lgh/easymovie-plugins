@@ -1,5 +1,5 @@
-/* @easymovie-plugin-bundle 1.0.3
-{"id":"com.douban.local","version":"1.0.3","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"tmdbToken|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
+/* @easymovie-plugin-bundle 1.0.7
+{"id":"com.douban.local","version":"1.0.7","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js"],"abi":1,"catalogApi":2,"contentKind":"regular","display":{"name":"豆瓣","description":"豆瓣影视元数据：榜单 / 详情 / 影人 / 评论","author":"EasyMovie"},"sourceCard":{"sourceId":"douban","label":"豆瓣","short":"开箱即用","brand":"#007722","englishLabel":"Douban","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIzOTUzNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzcxMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LDQ1KSBzY2FsZSgxLDEpIj48cGF0aCBkPSJNMjAgMjNIMTQwVjM3SDIwWiBNMzAgNDlIMTMwVjEwM0gxMThMMTEwIDEzMEgxNDFWMTQ0SDE5VjEzMEg1MEw0MiAxMDNIMzBaIE00OSA2NFY4OEgxMTFWNjRaIE02MCAxMDNMNjkgMTMwSDkxTDEwMCAxMDNaIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L2c+PC9zdmc+DQo=","configHint":"IMDb / TMDB 反查令牌","routePriority":20,"configBindings":{"apiKey":"|douban|apiKey","tmdbToken":"tmdbToken|douban|tmdbToken"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personPopular","media.personDetail","media.personCredits","media.personPhotos","media.collection","media.collectionBySlug","media.discoverCollections","media.discoverAwards","media.recommendations","media.awards","media.awardCeremony","media.ceremony","media.relatedCollections","media.posters","media.backdrops","media.comments","media.commentFull","media.logo","media.watchProviders","media.trailers","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.ids","media.ids.reverse","media.ids.lookup"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["douban.com","doubanio.com","simkl.com","qlever.dev","themoviedb.org"],"configSchema":[{"key":"apiKey","type":"text","label":"豆瓣 apiKey","description":"留空用内置公共凭据","default":""},{"key":"tmdbToken","type":"secret","label":"TMDB 令牌","description":"仅用于 logo / 平台桥接","default":""}],"paramsSchema":{"media.ids":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true}],"media.logo":[{"key":"id","type":"text","label":"豆瓣 subject id","required":true},{"key":"variant","type":"enum","label":"logo 档位","required":false,"options":[{"value":"large","label":"大图"},{"value":"small","label":"小图"}]}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000,"media.ids":86400000,"media.ids.reverse":86400000,"media.logo":3600000}},"imagePolicy":{"domains":[{"domains":[{"host":"doubanio.com","match":"suffix"}],"headers":{"Referer":"https://m.douban.com/"},"tier":{"pattern":"\\/view\\/photo\\/(?:l|raw|m|s|small)\\/","replacement":"/view/photo/{TIER}/"}}]},"openUrlPolicy":"allow"}
 @end-manifest */
 // 豆瓣插件 —— 宿主能力垫片 + id/logo 原生能力（quickjs worker 内运行）。
 // 本文件由 tools/build_douban_plugin.mjs 与「DoubanSource 机译体」拼成最终 code。
@@ -11,7 +11,7 @@
 
 var PluginManifest = {
   id: 'com.douban.local',
-  version: '1.0.3',
+  version: '1.0.7',
   updateUrl: 'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
   updateUrls: [
     'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/douban.plugin.js',
@@ -19,6 +19,7 @@ var PluginManifest = {
     'https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/douban.plugin.js'
   ],
   abi: 1,
+  catalogApi: 2,
   // 正剧底座：只服务首页/发现/详情/搜索的正剧视图，短剧由 com.duanjubaike.local 独立生效。
   contentKind: 'regular',
   display: {
@@ -46,7 +47,7 @@ var PluginManifest = {
     'media.discoverAwards', 'media.recommendations', 'media.awards',
     'media.awardCeremony', 'media.ceremony', 'media.relatedCollections',
     'media.posters', 'media.backdrops', 'media.comments', 'media.commentFull',
-    'media.logo', 'media.watchProviders',
+    'media.logo', 'media.watchProviders', 'media.trailers',
     'media.sections', 'media.section', 'media.filters', 'media.detailBlocks', 'media.detailBlock',
     'media.personBlocks', 'media.personBlock', 'media.searchTabs', 'media.capabilities',
     'media.ids', 'media.ids.reverse', 'media.ids.lookup'
@@ -164,7 +165,9 @@ var HttpClient = {
   /** 对齐原生 getString：params 拼 query；非 2xx 抛 `HTTP <status>`。 */
   getString: async function (o) {
     var url = withParams(o.url, o.params);
-    var timeout = Math.max(o.connectTimeout || 12000, o.readTimeout || 12000);
+    // ★ 2026-12-25：单次取数常规超时封顶 10s（+ ECH 兜底 4s = 14s < 20s 硬超时），
+    //   避免弱网下一次慢请求把同步阻塞的插件 worker 占满、拖垮同批所有 intent。
+    var timeout = Math.min(Math.max(o.connectTimeout || 12000, o.readTimeout || 12000), 10000);
     try {
       var r = await host.http.get(url, { headers: o.headers, timeoutMs: timeout });
       var e = hostErr(r, 'GET 失败');
@@ -174,8 +177,11 @@ var HttpClient = {
     } catch (first) {
       // ★ 2026-12-13：HTTP 403 是真挑战语义，保留原样交给 getStringSolvingChallenge 解；
       //   其它失败（DNS 污染 / 连接重置 / 超时）多为海外域被墙 → ECH 直连兜底。
+      // ★ 2026-12-25：ECH 兜底是「兜底」而非第二条主路，超时封顶 4s。
+      //   host.http 桥在 worker 侧同步阻塞，常规 12s + ECH 12s = 24s 会撞穿
+      //   PluginEngine.call 的 20s 硬超时并堵死同批所有 intent（真机已复现）。
       if (/^HTTP 403/.test(String(first && first.message ? first.message : first))) throw first;
-      var ech = await host.http.ech(url, 'GET', o.headers || {}, '', timeout);
+      var ech = await host.http.ech(url, 'GET', o.headers || {}, '', Math.min(timeout, 4000));
       var ee = hostErr(ech, 'ECH 兜底失败');
       if (ee) throw first; // ECH 也失败时抛原始异常（保留调用方错误语义）
       if (typeof ech.body !== 'string') throw first;
@@ -992,6 +998,7 @@ class ScrollerFetch {
  * - 新增 ui 渲染建议。
  */
                        
+                         
                                      
               
                                  
@@ -1031,7 +1038,7 @@ class ScrollerFetch {
               
                     
                
-                     
+                            
                       
  
 
@@ -1090,6 +1097,7 @@ class SearchTabKey {
 
 /** 筛选页的顶部分类 tab（如「电影」「剧集」） */
                          
+                           
                                                                   
               
                
@@ -1128,6 +1136,8 @@ class DetailBlockKind {
   static          POSTERS = 'posters';
   /** 剧照条带（预览+全部弹窗） */
   static          BACKDROPS = 'backdrops';
+  /** 预告片列表（横滑卡 + 点击播放；仅声明 media.trailers 的底座下发） */
+  static          TRAILERS = 'trailers';
   /** 猜你喜欢（横滑推荐列；无推荐端点的底座不下发） */
   static          RECS = 'recs';
   /** 奖项提名（纵向列表；无奖项概念的底座不下发） */
@@ -1201,6 +1211,8 @@ class PersonBlockKind {
                      
              
                   
+                       
+                          
                 
                         
                             
@@ -1443,6 +1455,7 @@ class PersonBlockKind {
 
 /** 精选专题简要信息（发现页专题卡片） */
                           
+                          
               
                
              
@@ -1674,6 +1687,29 @@ class PersonBlockKind {
  
 
 /**
+ * 预告片统一契约（2026-12-24）：由声明 media.trailers 能力的底座下发，
+ * 发现页建筑大屏消费；宿主不认识任何具体站点，只按 directUrl/代理模板裁决可播直链。
+ */
+                       
+                                            
+              
+                                    
+                
+                                                   
+               
+                                                 
+               
+               
+                    
+                                   
+                   
+                      
+                
+                                        
+                    
+ 
+
+/**
  * 播放平台（2026-11-28）：本片在哪些流媒体平台可看（watch provider）。
  * 数据来源 TMDB /{type}/{id}/watch/providers（区域挑选在源侧收口）；
  * logoPath 是 TMDB 图床**相对路径**（/xxx.jpg）——与 logo 负载同口径，
@@ -1798,6 +1834,7 @@ class DataSlot {
    * 发现页板块清单：同 HOME_SECTIONS，固定区为 banner（discover.trending.all）+ 演员。
    */
   static          DISCOVER_SECTIONS = 'discover.sections';
+  static          SHORT_SECTIONS = 'short.sections';
   /**
    * 板块数据执行：按 DataParams.section（整包 SectionSpec）取该板块的数据列表。
    *
@@ -1830,7 +1867,6 @@ class DataSlot {
    */
   static          DISCOVER_CAST = 'discover.cast';
   static          DISCOVER_SEARCH = 'discover.search';
-
   // ---- 详情（DetailPage） ----
   static          DETAIL_MAIN = 'detail.main';
   static          DETAIL_CREDITS = 'detail.credits';
@@ -1839,6 +1875,12 @@ class DataSlot {
   static          DETAIL_RECOMMENDATIONS = 'detail.recommendations';
   static          DETAIL_POSTERS = 'detail.posters';
   static          DETAIL_BACKDROPS = 'detail.backdrops';
+  /**
+   * 详情页预告片列表（TrailerClip[]，可选辅助能力；id 型槽位限定同命名空间）。
+   * ★ 不作为主数据获取：页面独立延迟取数，RouteTable 标 auxiliary=true（不计熔断/不重试），
+   *   底层插件调用走 lane='isolated' peer 引擎，任何底座的预告片慢/失败都不影响详情主数据。
+   */
+  static          DETAIL_TRAILERS = 'detail.trailers';
   static          DETAIL_AWARDS = 'detail.awards';
   /**
    * 相关合集（豆瓣 doulist 列表 → App 内以「合集」消费）。
@@ -1989,6 +2031,8 @@ class DataCap {
   static          PROVIDERS = 'providers';
   static          POSTERS = 'posters';
   static          BACKDROPS = 'backdrops';
+  /** 预告片能力短名（media.trailers）；槽位名见 DataSlot.TRAILERS */
+  static          TRAILERS = 'trailers';
 }
 
 /**
@@ -2008,6 +2052,7 @@ class DataCap {
               
                   
                  
+                                         
                   
                             
      
@@ -4189,7 +4234,9 @@ const DOUBAN_AWARD_COVER_SEEDS                         = [
  *   apikey 实测可用但未接线——搜索已有 frodo 通道，注意此端点的 apikey 只认表单体、
  *   放 headers 会 403）。验证过可用：/movie/{id}/reviews（长评，未接线）、
  *   /celebrity/{id}/photos（影人图库 → 已接线 fetchPersonPhotos，人物页「照片」相册）、
- *   /movie/{id}/videos（端点通但实测恒空，豆瓣已不存预告片，勿接线）—— 见 tools/douban_expand_probe.py。
+ *   /movie/{id}/videos（端点通但实测恒空，勿用）—— 见 tools/douban_expand_probe.py；
+ *   预告片改走详情 `/movie/{id}` 的 `trailers[].video_url` 直链（2026-12-25 实测可播，
+ *   已接线 getTrailers / media.trailers）。
  * - 剧集全季：frodo /movie/{id}/seasons 返回同系列**兄弟季**独立 subject 列表
  *   （不含自身；电影/单季=空数组）→ 已接线 getSeasons（兄弟季 + 详情标题补当前季）。
  * - 影人搜索：j/subject_suggest（联想混排 movie/tv/celebrity）是唯一公开影人检索通道
@@ -4539,6 +4586,10 @@ class DoubanSource                            {
    *   跳转带的 region=CN 预选因此天然兼容。
    */
   async pageFilters()                           {
+    return this.filterSpecs();
+  }
+
+  filterSpecs()                  {
     const dim = (key        , title        , options                    )                => {
       return { key: key, title: title, options: options };
     };
@@ -4824,6 +4875,7 @@ class DoubanSource                            {
     const list                    = [
       { key: 'tagline', kind: DetailBlockKind.TAGLINE, title: '' },
       { key: 'bio', kind: DetailBlockKind.BIO, title: '简介' },
+      { key: 'trailers', kind: DetailBlockKind.TRAILERS, title: '预告片' },
       { key: 'credits', kind: DetailBlockKind.CREDITS, title: '演员' },
       { key: 'comments', kind: DetailBlockKind.COMMENTS, title: '影评' }
     ];
@@ -5597,6 +5649,71 @@ class DoubanSource                            {
     return out;
   }
 
+  /**
+   * 视频列表（2026-12-25 升级）：豆瓣详情 `/movie/{id}` 只带 1 条主预告片，
+   * 完整视频在独立端点 `/movie/{id}/trailers`（type A 预告片 / B 片段 / C 花絮 / MV），
+   * 另有 `/movie/{id}/videos` 的影评剪辑 / 解说视频（UGC）。两路并发取齐后按 id 去重，
+   * 全部映射进统一 TrailerClip 契约，供影视详情预告片舱与发现页广场大屏共用。
+   * 每条均带 `video_url` 直链（vt 与 sv 系列 doubanio.com mp4）与 `cover_url` 封面；
+   * 两路皆空或皆失败时回落详情 trailers，保证弱网/老数据仍有一条主预告片。
+   */
+  async getTrailers(_mediaType           , id        )                         {
+    const out                = [];
+    const seen = new Set        ();
+    const pushRow = (raw                    , prefix        , official         , fallbackType        )       => {
+      const t = DoubanJson.obj(raw);
+      const directUrl = DoubanJson.str(t, 'video_url');
+      if (!/^https?:\/\//i.test(directUrl)) {
+        return;
+      }
+      const rowId = DoubanJson.str(t, 'id');
+      if (rowId.length === 0 || seen.has(prefix + rowId)) {
+        return;
+      }
+      seen.add(prefix + rowId);
+      const typeName = DoubanJson.str(t, 'type_name');
+      const title = DoubanJson.str(t, 'title');
+      out.push({
+        key: rowId,
+        title: title.length > 0 ? title : (official ? '预告片' : '视频'),
+        site: 'Douban',
+        type: typeName.length > 0 ? typeName : fallbackType,
+        official: official,
+        watchUrl: DoubanJson.str(t, 'sharing_url'),
+        thumb: DoubanJson.hq(DoubanJson.str(t, 'cover_url')),
+        directUrl: directUrl
+      });
+    };
+    // ★ 真机 2026-12-25 教训：host.http 桥在 worker 侧同步阻塞，并发请求实际串行，
+    //   且单次失败要吃「常规超时 + ECH 兜底 4s」。故三路严格串行 + 短超时，
+    //   最坏总耗时 < PluginEngine.call 的 20s 硬超时，避免拖垮同批所有 intent。
+    const officialRes = await this.getJson(`/movie/${id}/trailers`, {}, 5000).catch(()       => null);
+    if (officialRes !== null) {
+      const officialRows = DoubanJson.arr(officialRes, 'trailers');
+      for (let i = 0; i < officialRows.length; i++) {
+        pushRow(officialRows[i], 't_', true, '预告片');
+      }
+      // 补充路：UGC 影评剪辑/解说，尽力而为，失败静默跳过不影响官方视频返回。
+      const videoRes = await this.getJson(`/movie/${id}/videos`, {}, 4000).catch(()       => null);
+      if (videoRes !== null) {
+        const videoRows = DoubanJson.arr(videoRes, 'videos');
+        for (let i = 0; i < videoRows.length; i++) {
+          pushRow(videoRows[i], 'v_', false, '剪辑');
+        }
+      }
+    } else {
+      // 主路失败回落详情自带 1 条主预告片，保证弱网仍有视频。
+      const detailRes = await this.getJson(`/movie/${id}`, {}, 5000).catch(()       => null);
+      if (detailRes !== null) {
+        const detailRows = DoubanJson.arr(detailRes, 'trailers');
+        for (let i = 0; i < detailRows.length; i++) {
+          pushRow(detailRows[i], 't_', true, '预告片');
+        }
+      }
+    }
+    return out;
+  }
+
   /* ==================== 筛选（discover：rexxar recommend 主路 + j 通道兜底） ==================== */
 
   /**
@@ -5800,6 +5917,7 @@ class DoubanSource                            {
    */
           static buildRegionWords()                      {
     const m                      = new Map();
+    m.set('ZH', '华语');
     m.set('CN', '中国大陆'); m.set('US', '美国'); m.set('KR', '韩国'); m.set('JP', '日本');
     m.set('GB', '英国'); m.set('FR', '法国'); m.set('DE', '德国'); m.set('IN', '印度');
     m.set('HK', '中国香港'); m.set('TW', '中国台湾'); m.set('TH', '泰国'); m.set('ES', '西班牙');
@@ -6746,7 +6864,7 @@ class DoubanSource                            {
     }
     const retry = await HttpClient.getString({
       url: m[0], headers: DoubanSource.HEADERS,
-      connectTimeout: 12000, readTimeout: 12000
+      connectTimeout: timeoutMs, readTimeout: timeoutMs
     });
     return JSON.parse(retry)                          ;
   }
@@ -7105,6 +7223,8 @@ async function invoke(request) {
       });
     case 'media.watchProviders':
       return await call(async function () { return ok(await __source.getWatchProviders(mt, id)); });
+    case 'media.trailers':
+      return await call(async function () { return ok(await __source.getTrailers(mt, id)); });
     case 'media.detailBlock':
       return await call(async function () {
         var key = strOf(p.key);
@@ -7131,3 +7251,216 @@ async function invoke(request) {
   }
 }
 
+// Flat catalog entry. The legacy dispatcher remains available to earlier hosts.
+var PluginCatalog = (function () {
+  function item(row, type) {
+    return { id: String(row.id), type: type || row.mediaType, title: row.title || row.name,
+      summary: row.overview || row.biography, image: row.posterPath || row.profilePath || row.cover,
+      backdrop: row.backdropPath, releaseDate: row.releaseDate || row.birthday,
+      originalTitle: row.originalTitle || row.latinName, originalLanguage: row.originalLanguage,
+      subtitle: row.knownForDepartment, rating: row.voteAverage, imdbId: row.imdbId,
+      ownerName: row.ownerName, updateTime: row.updateTime, itemCount: row.itemCount };
+  }
+
+  function award(row) {
+    return Object.assign(item(row, 'award'), { year: row.year, number: row.number,
+      location: row.location, startTime: row.startTime, endTime: row.endTime });
+  }
+
+  function tmdbImage(path, size) {
+    return path && path.startsWith('/') ? 'https://image.tmdb.org/t/p/' + size + path : path;
+  }
+
+  function page(rows, n, more, type) {
+    return { data: rows.map(function (row) { return item(row, type); }), nextCursor: more ? String(n + 1) : undefined };
+  }
+
+  function rows(items, type) {
+    return { data: items.map(function (row) { return { item: item(row, type) }; }) };
+  }
+
+  var videoLists = [
+    { id: 'popular-movie', name: '热门电影', category: 'movie', load: function (n) { return __source.fetchPopular('movie', n); } },
+    { id: 'popular-tv', name: '热门剧集', category: 'tv', load: function (n) { return __source.fetchPopular('tv', n); } },
+    { id: 'top-movie', name: '豆瓣高分电影', category: 'movie', load: function (n) { return __source.fetchTopRated('movie', n); } },
+    { id: 'top-tv', name: '豆瓣高分剧集', category: 'tv', load: function (n) { return __source.fetchTopRated('tv', n); } },
+    { id: 'chinese-movie', name: '华语电影', category: 'movie', fixed: { region: 'ZH' } },
+    { id: 'chinese-tv', name: '华语剧集', category: 'tv', fixed: { region: 'ZH' } },
+    { id: 'anime', name: '动漫', category: 'anime' },
+    { id: 'variety', name: '综艺', category: 'variety' },
+    { id: 'documentary', name: '纪录片', category: 'doc' }
+  ];
+  var categories = __source.filterSpecs();
+
+  function categoryFor(id) {
+    return categories.find(function (value) { return value.key === id; });
+  }
+
+  function queryCategory(category, filters, n) {
+    return __source.fetchFilterPage(Object.assign({}, filters, category.fixed, { page: String(n) }));
+  }
+
+  function fields(tab, fixed) {
+    return tab.dims.filter(function (dim) { return !fixed || !(dim.key in fixed); }).map(function (dim) {
+      return { key: dim.key, label: dim.title, options: dim.options };
+    });
+  }
+
+  async function loadCharts() {
+    var charts = await ConcurrentPool.run(DOUBAN_COLLECTION_SEEDS.map(function (seed) {
+      return async function () {
+        var sourceRows = await __source.chartItems(seed.slug, 4);
+        var entries = DoubanJson.mapChartItems(sourceRows).map(function (row, index) {
+          return { rank: index + 1, item: item(row) };
+        });
+        return { id: seed.slug, type: 'chart', title: seed.name, detail: false, entries: entries };
+      };
+    }), 3);
+    return { data: charts.filter(function (chart) { return chart && chart.entries.length > 0; }) };
+  }
+
+  async function loadList(id, query) {
+    if (id === 'douban-charts') return await loadCharts();
+    if (id === 'award-ceremonies') return { data: (await __source.fetchDiscoverAwards()).map(award) };
+    if (id === 'featured-doulists') {
+      return page(await __source.fetchRelatedCollections('movie', 1292052), 1, false, 'collection');
+    }
+    var list = videoLists.find(function (value) { return value.id === id; });
+    var category = categoryFor(list.category);
+    var n = pageNo(query.cursor);
+    var filters = Object.assign({}, query.filters, list.fixed);
+    var result = list.load && Object.keys(filters).length === 0 ? await list.load(n) :
+      await queryCategory(category, filters, n);
+    return page(result, n, result.length >= 20, category.fixed.mediaType);
+  }
+
+  async function search(query) {
+    var n = pageNo(query.cursor);
+    var type = query.types[0];
+    var result = type === 'person' ? await __source.searchPerson(query.keyword, n) :
+      type === 'collection' ? await __source.searchCollection(query.keyword, n) :
+      type === 'movie' || type === 'tv' ? await __source.searchByType(query.keyword, type, n) : await __source.search(query.keyword, n);
+    return page(result.results, n, n < result.totalPages, type);
+  }
+
+  var ceremonyRequests = new Map();
+  function ceremony(id) {
+    if (!ceremonyRequests.has(id)) {
+      if (ceremonyRequests.size >= 4) ceremonyRequests.delete(ceremonyRequests.keys().next().value);
+      ceremonyRequests.set(id, __source.fetchAwardCeremony(id).catch(function (error) {
+        ceremonyRequests.delete(id);
+        throw error;
+      }));
+    }
+    return ceremonyRequests.get(id);
+  }
+
+  async function loadDetail(ref) {
+    var id = Number(ref.id);
+    if (ref.type === 'person') return { item: item(await __source.fetchPersonDetail(id), 'person'), parts: ['works', 'photos'] };
+    if (ref.type === 'collection') return { item: item(await __source.fetchCollection(id, 1), 'collection'), parts: ['works'] };
+    if (ref.type === 'award') return { item: award(await ceremony(id)), parts: ['prizes', 'ceremonies'] };
+    var detail = await __source.getDetail(ref.type, id);
+    return { item: item(detail, ref.type), tagline: detail.tagline, status: detail.status,
+      duration: (detail.episodeRunTime || [])[0], genres: (detail.genres || []).map(function (value) { return value.name; }),
+      parts: (ref.type === 'tv' ? ['seasons', 'episodes'] : []).concat('cast', 'posters', 'backdrops', 'trailers',
+        'recommendations', 'awards', 'collections', 'comments', tmdbToken ? ['logos', 'providers'] : []) };
+  }
+
+  function pictures(items) {
+    return { data: items.map(function (row) { return { image: row.path, aspectRatio: row.aspectRatio }; }) };
+  }
+
+  async function loadDetailPart(ref, part, query) {
+    var id = Number(ref.id);
+    var type = ref.type;
+    switch (part) {
+      case 'cast': {
+        var credits = await __source.getCredits(type, id);
+        return { data: credits.cast.map(function (row) { return { item: item(row, 'person'), role: row.character }; })
+          .concat(credits.crew.map(function (row) { return { item: item(row, 'person'), role: row.job, department: row.department }; })) };
+      }
+      case 'seasons': return { data: (await __source.getSeasons(id)).map(function (row) {
+        return { seasonNumber: row.seasonNumber, episodeCount: row.episodeCount, title: row.name, text: row.overview,
+          image: row.posterPath, baseTitle: row.baseTitle,
+          item: row.scopeId ? { id: String(row.scopeId), type: 'tv', title: row.name } : undefined };
+      }) };
+      case 'episodes': return { data: (await __source.getSeasonEpisodes(id, query.season ?? 1, query.titleHint)).map(function (row) {
+        return { episodeNumber: row.episodeNumber, title: row.name, text: row.overview, image: row.stillPath, date: row.airDate };
+      }) };
+      case 'works': {
+        if (type === 'collection') return rows(await __source.fetchDoulistItems(id, query.limit));
+        return { data: (await __source.fetchPersonCredits(id)).map(function (row) {
+          return { item: item(row), role: row.isCast ? row.character : row.job, department: row.isCast ? undefined : row.department };
+        }) };
+      }
+      case 'prizes': return { data: (await ceremony(id)).prizeGroups.flatMap(function (group) {
+        return group.categories.flatMap(function (category) {
+          return category.results.map(function (result) {
+            return { group: group.title, category: category.title, won: result.won, text: result.info,
+              item: { id: String(result.id), type: result.kind, title: result.title, image: result.cover } };
+          });
+        });
+      }) };
+      case 'ceremonies': return { data: (await ceremony(id)).siblings.map(function (row) { return { item: award(row) }; }) };
+      case 'photos': return pictures(await __source.fetchPersonPhotos(id));
+      case 'posters': return pictures(await __source.getPosters(type, id));
+      case 'backdrops': return pictures(await __source.getBackdrops(type, id));
+      case 'recommendations': return rows(await __source.getRecommendations(type, id));
+      case 'collections': return rows(await __source.fetchRelatedCollections(type, id), 'collection');
+      case 'awards': return { data: (await __source.getAwards(type, id)).map(function (row) {
+        return { title: row.category, text: row.ceremony, won: row.won, categoryHref: row.categoryHref,
+          item: row.ceremonyId > 0 ? { id: String(row.ceremonyId), type: 'award', title: row.ceremony } : undefined };
+      }) };
+      case 'trailers': return { data: (await __source.getTrailers(type, id)).map(function (row) {
+        return { id: row.key, title: row.title, text: row.site, image: row.thumb, url: row.watchUrl,
+          directUrl: row.directUrl, clipType: row.type, official: row.official };
+      }) };
+      case 'comments': {
+        var offset = Number(query.cursor || 0);
+        var comments = await __source.getComments(type, id, offset);
+        return { data: comments.map(function (row) {
+          return { id: row.id, author: row.author, title: row.title, text: row.content, image: row.avatar,
+            date: row.date, rating: row.rating, likes: row.likes, photos: row.photos, hasFull: row.hasFull };
+        }), nextCursor: comments.length === 20 ? String(offset + comments.length) : undefined };
+      }
+      case 'logos': {
+        var logo = (await __source.getLogo(type, id, query.language || '', query.variant || 'large')).split('|');
+        return { data: logo[0] ? [{ image: tmdbImage(logo[0], 'w500'), aspectRatio: Number(logo[1]) || 0 }] : [] };
+      }
+      case 'providers': return { data: (await __source.getWatchProviders(type, id)).map(function (row) {
+        return { id: String(row.providerId), title: row.name, image: tmdbImage(row.logoPath, 'w92') };
+      }) };
+      default: throw new Error('未知的豆瓣详情项');
+    }
+  }
+
+  return {
+    lists: videoLists.map(function (list) {
+      var category = categoryFor(list.category);
+      return { id: list.id, type: category.fixed.mediaType, name: list.name, filters: fields(category, list.fixed) };
+    }).concat([
+      { id: 'douban-charts', name: '豆瓣榜单', type: 'chart' },
+      { id: 'featured-doulists', name: '豆瓣片单', type: 'collection' },
+      { id: 'award-ceremonies', name: '奖项典礼', type: 'award' }
+    ]),
+    filterCategories: categories.map(function (category) {
+      return { id: category.key, name: category.title, type: category.fixed.mediaType, filters: fields(category) };
+    }),
+    loadList: loadList, search: search, loadDetail: loadDetail, loadDetailPart: loadDetailPart,
+    configure: function (values) {
+      apiKey = DEFAULT_KEY;
+      tmdbToken = '';
+      applyParams(values);
+      ceremonyRequests.clear();
+    },
+    searchTypes: [{ value: 'movie', label: '电影' }, { value: 'tv', label: '剧集' },
+      { value: 'person', label: '人物' }, { value: 'collection', label: '片单' }],
+    filter: async function (id, query) {
+      var category = categoryFor(id);
+      var n = pageNo(query.cursor);
+      var result = await queryCategory(category, query.filters, n);
+      return page(result, n, result.length >= 20, category.fixed.mediaType);
+    }
+  };
+})();
