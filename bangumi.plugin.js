@@ -1,5 +1,5 @@
-/* @easymovie-plugin-bundle 1.0.0
-{"id":"com.bangumi.local","version":"1.0.0","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/bangumi.plugin.js"],"abi":1,"contentKind":"regular","display":{"name":"Bangumi","description":"Bangumi 番剧：日历 / 排名 / 分集 / 影人","author":"EasyMovie"},"sourceCard":{"sourceId":"bangumi","label":"Bangumi","short":"动漫追番","brand":"#F09199","englishLabel":"Bangumi TV","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGRjRGOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Y5RENFNyIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQzLDQyKSBzY2FsZSgxLjA2MjUsMS4wNjI1KSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJicCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNGRjMzOTkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRjc3QUIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNNjIgMzVMNDMgMTJNODYgMzVMMTA2IDEwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjYnApIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zOCAzN0gxMjVRMTQ2IDM3IDE0NiA1OFYxMTNRMTQ2IDEzNCAxMjUgMTM0SDg2TDYwIDE1MUw2NCAxMzRIMzVRMTUgMTM0IDE1IDExM1Y1OFExNSAzNyAzOCAzN1oiIGZpbGw9InVybCgjYnApIi8+PHBhdGggZD0iTTM3IDQ5SDEyNFExMzQgNDkgMTM0IDU5VjExMlExMzQgMTIyIDEyNCAxMjJIODJMNzAgMTMxTDcyIDEyMkgzN1EyNyAxMjIgMjcgMTEyVjU5UTI3IDQ5IDM3IDQ5WiIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNicCkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+PHBhdGggZD0iTTM3IDc0TDUyIDgxTDM3IDg4TTEyMiA3NEwxMDcgODFMMTIyIDg4TTY3IDc4SDkyTDgwIDk5WiIvPjxwYXRoIGQ9Ik0zNiA5OUg1M00zNiAxMDVINTNNMTA3IDk5SDEyNE0xMDcgMTA1SDEyNCIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48L2c+PC9nPjwvc3ZnPg0K","configHint":"自定义镜像站","configBindings":{"mirror":"bangumiMirror|bangumi|mirror"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personDetail","media.personCredits","media.personPhotos","media.logo","media.comments","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.scrapeResolve","media.scrapeSeasons"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["bgm.tv","api.bgm.tv","lain.bgm.tv","bgmimg.anibt.net","next.bgm.lat","next.bangumi.lat","bgmapi.com","api.bgmapi.com"],"configSchema":[{"key":"mirror","type":"text","label":"自定义镜像站","description":"留空用内置镜像梯队","default":""}],"imagePolicy":{"domains":[{"domains":[{"host":"lain.bgm.tv","match":"exact"},{"host":"bgmimg.anibt.net","match":"exact"}],"sizeRoute":{"urlPattern":"(?:lain\\.bgm\\.tv|bgmimg\\.anibt\\.net)\\/","mirrorFrom":"lain.bgm.tv","mirrorTo":"bgmimg.anibt.net","largePattern":"^w?(780|1280|original)$","smallPattern":"^w(92|154|185|240|300|342)$","smallN":400,"defaultN":800,"routePattern":"\\/r\\/\\d+\\/","routeTemplate":"/r/{N}/","bucketPattern":"\\/pic\\/cover\\/[lcmsg]\\/","bucketTo":"/pic/cover/l/","pathPattern":"pic/cover/"}}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000}},"openUrlPolicy":"allow"}
+/* @easymovie-plugin-bundle 1.0.5
+{"id":"com.bangumi.local","version":"1.0.5","updateUrl":"https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js","updateUrls":["https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js","https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js","https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/bangumi.plugin.js"],"abi":1,"catalogApi":2,"contentKind":"regular","display":{"name":"Bangumi","description":"Bangumi 番剧：日历 / 排名 / 分集 / 影人","author":"EasyMovie"},"sourceCard":{"sourceId":"bangumi","label":"Bangumi","short":"动漫追番","brand":"#F09199","englishLabel":"Bangumi TV","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRpbGUiIHgxPSIwIiB5MT0iMCIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGRjRGOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Y5RENFNyIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJyaW0iIHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNDgiIHJ4PSI1NSIgZmlsbD0idXJsKCN0aWxlKSIvPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjQ2IiByeD0iNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW0pIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQzLDQyKSBzY2FsZSgxLjA2MjUsMS4wNjI1KSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJicCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNGRjMzOTkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRjc3QUIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNNjIgMzVMNDMgMTJNODYgMzVMMTA2IDEwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjYnApIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zOCAzN0gxMjVRMTQ2IDM3IDE0NiA1OFYxMTNRMTQ2IDEzNCAxMjUgMTM0SDg2TDYwIDE1MUw2NCAxMzRIMzVRMTUgMTM0IDE1IDExM1Y1OFExNSAzNyAzOCAzN1oiIGZpbGw9InVybCgjYnApIi8+PHBhdGggZD0iTTM3IDQ5SDEyNFExMzQgNDkgMTM0IDU5VjExMlExMzQgMTIyIDEyNCAxMjJIODJMNzAgMTMxTDcyIDEyMkgzN1EyNyAxMjIgMjcgMTEyVjU5UTI3IDQ5IDM3IDQ5WiIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNicCkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+PHBhdGggZD0iTTM3IDc0TDUyIDgxTDM3IDg4TTEyMiA3NEwxMDcgODFMMTIyIDg4TTY3IDc4SDkyTDgwIDk5WiIvPjxwYXRoIGQ9Ik0zNiA5OUg1M00zNiAxMDVINTNNMTA3IDk5SDEyNE0xMDcgMTA1SDEyNCIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48L2c+PC9nPjwvc3ZnPg0K","configHint":"自定义镜像站","configBindings":{"mirror":"bangumiMirror|bangumi|mirror"}},"capabilities":["config.apply","capabilities.refresh","view.home","view.discover","view.detail","view.person","view.search","section.items","media.trending","media.popular","media.topRated","media.discover","media.search","media.searchByType","media.searchPerson","media.searchCollection","media.detail","media.seasonEpisodes","media.seasons","media.credits","media.personDetail","media.personCredits","media.personPhotos","media.logo","media.comments","media.sections","media.section","media.filters","media.detailBlocks","media.detailBlock","media.personBlocks","media.personBlock","media.searchTabs","media.capabilities","media.scrapeResolve","media.scrapeSeasons"],"blockKinds":["mediaRow","chart","schedule","collectionRow","awards","credits","text","filterPanel"],"hostAllowlist":["bgm.tv","api.bgm.tv","lain.bgm.tv","bgmimg.anibt.net","next.bgm.lat","next.bangumi.lat","bgmapi.com","api.bgmapi.com","bgmapi.anibt.net"],"configSchema":[{"key":"mirror","type":"text","label":"自定义镜像站","description":"留空用内置镜像梯队","default":""}],"imagePolicy":{"domains":[{"domains":[{"host":"lain.bgm.tv","match":"exact"},{"host":"bgmimg.anibt.net","match":"exact"}],"sizeRoute":{"urlPattern":"(?:lain\\.bgm\\.tv|bgmimg\\.anibt\\.net)\\/","mirrorFrom":"lain.bgm.tv","mirrorTo":"bgmimg.anibt.net","largePattern":"^w?(780|1280|original)$","smallPattern":"^w(92|154|185|240|300|342)$","smallN":400,"defaultN":800,"routePattern":"\\/r\\/\\d+\\/","routeTemplate":"/r/{N}/","bucketPattern":"\\/pic\\/cover\\/[lcmsg]\\/","bucketTo":"/pic/cover/l/","pathPattern":"pic/cover/"}}]},"runtime":{"timeoutMs":30000,"maxPageSize":50,"cacheTtlMs":{"view.home":1800000,"view.discover":1800000,"media.sections":3600000,"media.filters":3600000,"media.detailBlocks":3600000,"media.personBlocks":3600000,"media.searchTabs":3600000,"media.capabilities":3600000}},"openUrlPolicy":"allow"}
 @end-manifest */
 // Bangumi 插件 —— 宿主能力垫片（quickjs worker 内运行）。
 // 本文件由 tools/build_bangumi_plugin.mjs 与 BangumiSource/BangumiJson 机译体拼成最终脚本。
@@ -11,7 +11,7 @@
 
 var PluginManifest = {
   id: 'com.bangumi.local',
-  version: '1.0.0',
+  version: '1.0.5',
   updateUrl: 'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js',
   updateUrls: [
     'https://ghproxy.net/https://raw.githubusercontent.com/ssp-lgh/easymovie-plugins/main/bangumi.plugin.js',
@@ -19,6 +19,7 @@ var PluginManifest = {
     'https://cdn.jsdelivr.net/gh/ssp-lgh/easymovie-plugins@main/bangumi.plugin.js'
   ],
   abi: 1,
+  catalogApi: 2,
   contentKind: 'regular',
   display: {
     name: 'Bangumi',
@@ -3074,3 +3075,132 @@ async function invoke(request) {
   }
 }
 
+// Bangumi's data declarations. This file is appended beside the legacy dispatcher.
+var PluginCatalog = (function () {
+  function item(row, type) {
+    return { id: String(row.id), type: type || row.mediaType || 'tv', title: row.title || row.name,
+      originalTitle: row.originalTitle, originalLanguage: row.originalLanguage,
+      summary: row.overview || row.biography, image: row.posterPath || row.profilePath,
+      backdrop: row.backdropPath, releaseDate: row.releaseDate || row.birthday, rating: row.voteAverage };
+  }
+
+  function page(rows, n, more) {
+    return { data: rows.map(function (row) { return item(row); }), nextCursor: more ? String(n + 1) : undefined };
+  }
+
+  var currentYear = new Date().getFullYear();
+  var years = Array.from({ length: 35 }, function (_, i) {
+    var year = String(currentYear - i);
+    return { value: year, label: year };
+  });
+  var tags = ['奇幻', '科幻', '日常', '校园', '恋爱', '悬疑', '运动'].map(function (value) {
+    return { value: value, label: value };
+  });
+  var filters = [
+    { key: 'year', label: '年份', options: years },
+    { key: 'tag', label: '题材', options: tags },
+    { key: 'sort', label: '排序', options: [
+      { value: 'heat', label: '热度' }, { value: 'rank', label: '排名' }, { value: 'score', label: '评分' }
+    ] }
+  ];
+  var charts = [
+    { id: 'rank', title: '总排行' }, { id: 'heat', title: '热门榜' }, { id: 'score', title: '高分榜' }
+  ];
+
+  async function queryAnime(query, defaultSort) {
+    await cfgReady();
+    var n = Number(query.cursor || 1);
+    var year = query.filters.year;
+    var sort = query.filters.sort || defaultSort;
+    var size = Math.min(25, query.limit || 25);
+    var rows = await __source.searchAnimes('', sort, query.filters.tag || '',
+      year ? year + '-01-01' : '', year ? String(Number(year) + 1) + '-01-01' : '', '', n, size);
+    return page(rows, n, rows.length >= size);
+  }
+
+  async function loadCharts() {
+    await cfgReady();
+    var data = [];
+    for (var chart of charts) {
+      var rows = await __source.searchAnimes('', chart.id, '', '', '', '', 1, 4);
+      if (rows.length === 0) continue;
+      data.push({ id: 'chart:' + chart.id, type: 'chart', title: chart.title, detail: false,
+        entries: rows.map(function (row, index) { return { rank: index + 1, item: item(row, 'tv') }; }) });
+    }
+    return { data: data };
+  }
+
+  async function loadSchedule() {
+    await cfgReady();
+    var days = await __source.buildWeekly(Infinity);
+    return { data: days.map(function (day) {
+      return { id: 'weekday:' + day.weekday, type: 'schedule', title: day.label, weekday: day.weekday, detail: false,
+        items: day.items.map(function (row) { return item(row, 'tv'); }) };
+    }) };
+  }
+
+  return {
+    lists: [
+      { id: 'popular-anime', name: '热门番剧', type: 'tv', filters: filters },
+      { id: 'currently-airing', name: '正在放送', type: 'tv' },
+      { id: 'airing-anime', name: '本周放送', type: 'schedule' },
+      { id: 'top-anime', name: '番剧排行', type: 'tv', filters: filters },
+      { id: 'anime-charts', name: '番剧热榜', type: 'chart' }
+    ],
+    filterCategories: [{ id: 'anime', name: '番剧', type: 'tv', filters: filters }],
+    filter: async function (_categoryId, query) { return await queryAnime(query, 'heat'); },
+    searchTypes: [{ value: 'tv', label: '番剧' }],
+    searchFilters: [{ key: 'tag', label: '题材', options: tags }],
+    loadList: async function (id, query) {
+      if (id === 'anime-charts') return await loadCharts();
+      if (id === 'airing-anime') return await loadSchedule();
+      if (id === 'currently-airing') {
+        await cfgReady();
+        var rows = await __source.fetchTrending('tv', 1);
+        var n = Number(query.cursor || 1);
+        var size = query.limit || 24;
+        return page(rows.slice((n - 1) * size, n * size), n, rows.length > n * size);
+      }
+      return await queryAnime(query, id === 'top-anime' ? 'rank' : 'heat');
+    },
+    search: async function (query) {
+      await cfgReady();
+      var n = Number(query.cursor || 1);
+      var rows = await __source.searchAnimes(query.keyword, 'match', query.filters.tag || '', '', '', '', n, 25);
+      return page(rows, n, rows.length >= 25);
+    },
+    loadDetail: async function (ref) {
+      await cfgReady();
+      var id = Number(ref.id);
+      if (ref.type === 'person') return { item: item(await __source.fetchPersonDetail(id), 'person'), parts: ['works'] };
+      var d = await __source.getDetail('tv', id);
+      return { item: item(d, ref.type), status: d.status, tagline: d.tagline,
+        genres: (d.genres || []).map(function (row) { return row.name; }),
+        parts: ['seasons', 'episodes', 'cast', 'recommendations', 'comments'] };
+    },
+    loadDetailPart: async function (ref, part, query) {
+      await cfgReady();
+      var id = Number(ref.id);
+      if (part === 'cast') return { data: (await __source.getCredits('tv', id)).cast.map(function (row) {
+        return { item: item(row, 'person'), role: row.character };
+      }) };
+      if (part === 'seasons') return { data: (await __source.getSeasons(id)).map(function (row) {
+        return { title: row.name, text: row.overview, seasonNumber: row.seasonNumber, episodeCount: row.episodeCount,
+          image: row.posterPath, item: row.scopeId ? { id: String(row.scopeId), type: 'tv', title: row.name } : undefined };
+      }) };
+      if (part === 'episodes') return { data: (await __source.getSeasonEpisodes(id, query.season === undefined ? 1 : query.season)).map(function (row) {
+        return { episodeNumber: row.episodeNumber, title: row.name, text: row.overview, date: row.airDate, image: row.stillPath };
+      }) };
+      if (part === 'comments') {
+        var offset = Number(query.cursor || 0);
+        var comments = await __source.getComments('tv', id, offset);
+        return { data: comments.map(function (row) {
+          return { id: row.id, title: row.author, text: row.content, date: row.date,
+            image: row.avatar, rating: row.rating };
+        }), nextCursor: comments.length >= 20 ? String(offset + comments.length) : undefined };
+      }
+      var rows = part === 'works' ? await __source.fetchPersonCredits(id) : await __source.getRecommendations('tv', id);
+      return { data: rows.map(function (row) { return { item: item(row) }; }) };
+    }
+  };
+})();
